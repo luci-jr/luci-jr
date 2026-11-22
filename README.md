@@ -321,6 +321,21 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
       <a href="https://github.com/luci-jr/egua-mano_gamer">📁 Ver Repositório</a> &nbsp;|&nbsp; <a href="https://luci-jr.github.io/egua-mano_gamer/">🕹️ Jogar Online</a>
     </td>
     <td width="50%" valign="top">
+      <h3>🚀 Especialização Back-End — Java 21 & Go (Golang)</h3>
+      <p>Hub central de especialização em engenharia Back-end reunindo projetos práticos completos de <b>Java 21</b> (POO, Coleções, Records, HttpClient e Gson) e <b>Go 1.22+</b> (concorrência, structs, ponteiros, net/http nativo, Gin Gonic, GORM, PostgreSQL e Docker). Código rigorosamente documentado com Clean Code e testes.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Go_1.22+-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Gin_Gonic-0081CB?style=flat-square"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      </p>
+      <a href="https://github.com/luci-jr/Desenvolvimento-Back-End">📁 Ver Repositório</a>
+    </td>
+  </tr>
+  <tr><td colspan="2"><br/></td></tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🌐 Comunidade Tech — Plataforma de Curadoria Educacional</h3>
       <p>Plataforma web concebida para apoiar iniciantes na área de Tecnologia da Informação com trilhas estruturadas por sistemas operacionais (Linux, WSL2, MacOS), linguagens e murais comunitários. SPA reativa desenvolvida em <b>Angular 21</b> com Signals, Control Flow moderno e integração de persistência em tempo real com <b>Firebase (Firestore & Hosting)</b>.</p>
       <p>
@@ -329,6 +344,17 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
         <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
       </p>
       <a href="https://github.com/luci-jr/comunidade-tech">📁 Ver Repositório</a> &nbsp;|&nbsp; <a href="https://comunidade.tech.lucivaldo.cloud/inicio">🌍 Acessar Online</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ Escola da Nuvem — Formações & Arquitetura AWS</h3>
+      <p>Repositório de especialização em Cloud Computing contendo laboratórios práticos, roteiros de arquitetura corporativa em nuvem AWS (EC2, S3, VPC, RDS, IAM, CloudWatch) e preparação oficial para certificações AWS Certified.</p>
+      <p>
+        <img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Cloud_Practitioner-232F3E?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Linux_Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
+        <img src="https://img.shields.io/badge/DevOps-00599E?style=flat-square"/>
+      </p>
+      <a href="https://github.com/luci-jr/Escola-da-Nuvem">📁 Ver Repositório</a>
     </td>
   </tr>
 </table>
