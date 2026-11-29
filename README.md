@@ -216,9 +216,35 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
         </a>
       </td>
       <td align="center" width="145">
+        <a href="https://www.credly.com/badges/b1607a50-f196-4224-8b4b-55d86a9aed48/public_url" target="_blank">
+          <img src="assets/badges/aws-connect-ai-fundamentals.png" width="95" alt="AWS Knowledge: Amazon Connect AI Fundamentals"/><br>
+          <sub><b>Amazon Connect</b><br>AI Fundamentals</sub>
+        </a>
+      </td>
+      <td align="center" width="145">
+        <a href="https://www.credly.com/badges/5c7ba447-12d5-4ffa-be74-aa3263d99922/public_url" target="_blank">
+          <img src="assets/badges/aws-connect-communications-specialist.png" width="95" alt="AWS Knowledge: Amazon Connect Communications Specialist"/><br>
+          <sub><b>Amazon Connect</b><br>Comms Specialist</sub>
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="145">
+        <a href="https://www.credly.com/badges/6b757e11-05eb-461b-b20b-6d6fff2b44a6/public_url" target="_blank">
+          <img src="assets/badges/aws-connect-developer.png" width="95" alt="AWS Knowledge: Amazon Connect Developer"/><br>
+          <sub><b>Amazon Connect</b><br>Developer</sub>
+        </a>
+      </td>
+      <td align="center" width="145">
+        <a href="https://www.credly.com/badges/bb02c94b-66e1-4d0e-b0c5-1d5ff6dd6cf1/public_url" target="_blank">
+          <img src="assets/badges/aws-connect-outbound-communications.png" width="95" alt="AWS Knowledge: Amazon Connect Outbound Communications"/><br>
+          <sub><b>Amazon Connect</b><br>Outbound Comms</sub>
+        </a>
+      </td>
+      <td align="center" width="145">
         <a href="https://www.credly.com/badges/050702b6-b279-4d3b-a38b-038bea61bd59/public_url" target="_blank">
           <img src="assets/badges/aws-amazon-connect.png" width="95" alt="AWS Knowledge: Amazon Connect Fundamentals"/><br>
-          <sub><b>AWS Amazon Connect</b><br>Fundamentals</sub>
+          <sub><b>Amazon Connect</b><br>Fundamentals</sub>
         </a>
       </td>
       <td align="center" width="145">
@@ -249,9 +275,13 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
   <tr><td colspan="2"><br/></td></tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>☁️ AWS Knowledge: Amazon Connect Fundamentals</h3>
-      <p>Formação Oficial em Nuvem & Contact Center Omnichannel — Amazon Web Services Training & Certification<br>
-      🏅 <i><a href="https://www.credly.com/badges/050702b6-b279-4d3b-a38b-038bea61bd59/public_url" target="_blank">Badge Oficial Credly</a></i></p>
+      <h3>☁️ AWS Knowledge: Trilha Especializada Amazon Connect (5 Badges Oficiais)</h3>
+      <p>Especialização Oficial em Contact Center na Nuvem, IA Conversacional e Omnichannel — AWS Training & Certification:<br>
+      • <b>Amazon Connect AI Fundamentals:</b> 🏅 <i><a href="https://www.credly.com/badges/b1607a50-f196-4224-8b4b-55d86a9aed48/public_url" target="_blank">Badge Oficial Credly</a></i><br>
+      • <b>Amazon Connect Communications Specialist:</b> 🏅 <i><a href="https://www.credly.com/badges/5c7ba447-12d5-4ffa-be74-aa3263d99922/public_url" target="_blank">Badge Oficial Credly</a></i><br>
+      • <b>Amazon Connect Developer:</b> 🏅 <i><a href="https://www.credly.com/badges/6b757e11-05eb-461b-b20b-6d6fff2b44a6/public_url" target="_blank">Badge Oficial Credly</a></i><br>
+      • <b>Amazon Connect Outbound Communications:</b> 🏅 <i><a href="https://www.credly.com/badges/bb02c94b-66e1-4d0e-b0c5-1d5ff6dd6cf1/public_url" target="_blank">Badge Oficial Credly</a></i><br>
+      • <b>Amazon Connect Fundamentals:</b> 🏅 <i><a href="https://www.credly.com/badges/050702b6-b279-4d3b-a38b-038bea61bd59/public_url" target="_blank">Badge Oficial Credly</a></i></p>
     </td>
   </tr>
   <tr><td colspan="2"><br/></td></tr>
