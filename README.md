@@ -281,7 +281,8 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
       • <b>Amazon Connect Communications Specialist:</b> 🏅 <i><a href="https://www.credly.com/badges/5c7ba447-12d5-4ffa-be74-aa3263d99922/public_url" target="_blank">Badge Oficial Credly</a></i><br>
       • <b>Amazon Connect Developer:</b> 🏅 <i><a href="https://www.credly.com/badges/6b757e11-05eb-461b-b20b-6d6fff2b44a6/public_url" target="_blank">Badge Oficial Credly</a></i><br>
       • <b>Amazon Connect Outbound Communications:</b> 🏅 <i><a href="https://www.credly.com/badges/bb02c94b-66e1-4d0e-b0c5-1d5ff6dd6cf1/public_url" target="_blank">Badge Oficial Credly</a></i><br>
-      • <b>Amazon Connect Fundamentals:</b> 🏅 <i><a href="https://www.credly.com/badges/050702b6-b279-4d3b-a38b-038bea61bd59/public_url" target="_blank">Badge Oficial Credly</a></i></p>
+      • <b>Amazon Connect Fundamentals:</b> 🏅 <i><a href="https://www.credly.com/badges/050702b6-b279-4d3b-a38b-038bea61bd59/public_url" target="_blank">Badge Oficial Credly</a></i><br>
+      • <b>Formação Amazon Connect (64h) — Escola da Nuvem:</b> Bots Amazon Lex, fluxos automatizados com IA e integração AWS • 🏅 <i>Validation: <code>KWUY4JYZZKFDU</code> • <a href="https://cursos.escoladanuvem.org/credential-validation" target="_blank">Certificado Oficial</a></i></p>
     </td>
   </tr>
   <tr><td colspan="2"><br/></td></tr>
