@@ -313,8 +313,8 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="assets/icons/nexus.png" width="22" height="22" align="middle" valign="middle"/> Nexus Ecosystem (Open Source Edition) — Squad de IA & Servidor MCP</h3>
-      <p>A versão aberta da plataforma autônoma multi-agente projetada para orquestração de desenvolvimento, automações operacionais e engenharia de contexto. Integra um servidor <b>Model Context Protocol (MCP)</b> construído em <b>Go (Golang 1.22+)</b> com comunicação bidirecional via JSON-RPC, persistência local em cofre de conhecimento tipado (Nexus Vault), execução de ferramentas sandboxed e governança de tarefas concorrentes.</p>
+      <h3><img src="assets/icons/nexus.png" width="22" height="22" align="middle" valign="middle"/> Jambu Core (Open Source Edition) — Squad de IA & Servidor MCP</h3>
+      <p>A versão aberta da plataforma autônoma multi-agente projetada para orquestração de desenvolvimento, automações operacionais e engenharia de contexto. Integra um servidor <b>Model Context Protocol (MCP)</b> construído em <b>Go (Golang 1.22+)</b> com comunicação bidirecional via JSON-RPC, persistência local em cofre de conhecimento tipado (Jambu Vault), execução de ferramentas sandboxed e governança de tarefas concorrentes.</p>
       <p>
         <img src="https://img.shields.io/badge/Go_1.22+-00ADD8?style=flat-square&logo=go&logoColor=white"/>
         <img src="https://img.shields.io/badge/MCP_Protocol-8A2BE2?style=flat-square"/>
@@ -322,7 +322,7 @@ Certificado oficialmente como **AWS Certified Cloud Practitioner (CLF-C02)** e g
         <img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
       </p>
-      <a href="https://github.com/luci-jr/nexus-ecosystem-open">📁 Ver Repositório</a>
+      <a href="https://github.com/luci-jr/jambu-core-open">📁 Ver Repositório</a>
     </td>
     <td width="50%" valign="top">
       <h3>🎰 Engine de Apostas (<a href="https://junglegaming.io/pt" target="_blank">Jungle Gaming</a>) — Jungle Slots 1987</h3>
