@@ -323,15 +323,18 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
     leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
 
     snake_path = os.path.join(OUT_DIR, "github-snake.svg")
+    snake_style = ""
     if os.path.exists(snake_path):
         with open(snake_path, encoding="utf-8") as sf:
             snake_raw = sf.read()
-        # Extrai viewBox e conteúdo interno do SVG gerado pelo Platane/snk
-        m_vb = re.search(r'viewBox="([^"]+)"', snake_raw)
-        vb = m_vb.group(1) if m_vb else "-16 -32 880 192"
         inner = re.sub(r'^<svg[^>]*>', '', snake_raw.strip())
         inner = re.sub(r'</svg>\s*$', '', inner)
-        grid_content = f'<svg x="54" y="42" width="790" height="172" viewBox="{vb}">{inner}</svg>'
+        m_st = re.search(r'<style[^>]*>.*?</style>', inner, flags=re.S)
+        if m_st:
+            snake_style = m_st.group(0)
+            inner = inner.replace(snake_style, "", 1)
+        # Platane/snk viewBox é "-16 -32 880 192"; translate(68, 72) scale(0.898) alinha perfeitamente ao card
+        grid_content = f'<g transform="translate(68, 72) scale(0.898)">{inner}</g>'
     else:
         cells_svg = []
         for wi, week in enumerate(weeks):
@@ -349,6 +352,7 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 234" width="880" height="234" role="img">
 <title>Contribuições no último ano: {fmt_int(total)}</title>
+{snake_style}
 <rect x="1" y="1" width="878" height="232" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
 <text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
