@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 198 44" width="198" height="44" role="img">
+<title>LINKEDIN</title>
+<!-- Sombra inferior 3D de botão -->
+<rect x="2" y="4" width="194" height="39" rx="7" fill="#38bdf8" fill-opacity=".35"/>
+<!-- Corpo do botão -->
+<rect x="2" y="1" width="194" height="38" rx="7" fill="#141b2d" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.5"/>
+<rect x="16" y="11" width="18" height="18" rx="4" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-width="1.4"/><text x="25" y="24.5" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#38bdf8" text-anchor="middle">in</text>
+<text x="44" y="24.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="800" fill="#f8fafc" letter-spacing="1">LINKEDIN</text>
+</svg>

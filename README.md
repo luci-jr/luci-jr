@@ -6,10 +6,10 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/lucivaldojr/"><img src="https://img.shields.io/badge/LINKEDIN-111622?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
-<a href="https://portifolio.lucivaldo.cloud"><img src="https://img.shields.io/badge/PORTFÓLIO%20WEB-111622?style=for-the-badge&logo=safari&logoColor=38bdf8" alt="Portfólio Web" /></a>
-<a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="https://img.shields.io/badge/JOGAR%20ÉGUA%20MANO!-111622?style=for-the-badge&logo=gamepad&logoColor=f59e0b" alt="Jogar Égua Mano! Gamer" /></a>
-<a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url"><img src="https://img.shields.io/badge/AWS%20CERTIFIED-111622?style=for-the-badge&logo=amazonaws&logoColor=f59e0b" alt="AWS Certified Cloud Practitioner" /></a>
+<a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/btn-linkedin.svg" width="198" alt="LinkedIn" /></a>
+<a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/btn-portfolio.svg" width="198" alt="Portfólio Web" /></a>
+<a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/profile/btn-egua-mano.svg" width="198" alt="Jogar Égua Mano! Gamer" /></a>
+<a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url"><img src="assets/profile/btn-aws.svg" width="198" alt="AWS Certified Cloud Practitioner" /></a>
 
 </div>
 
