@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 36" width="340" height="36" role="img">
-<title>LUCI-BOY ADVANCE</title>
+<title>ÉGUA MANO! GAMER · WASM</title>
 <path d="M12,1 H328 A11,11 0 0 1 339,12 V36 H1 V12 A11,11 0 0 1 12,1 Z" fill="#161d2e" stroke="#263147" stroke-width="1.5"/>
 <circle cx="22" cy="18" r="3.5" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
-<text x="170" y="22" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="800" fill="#94a3b8" text-anchor="middle" letter-spacing="2">LUCI-BOY ADVANCE · WASM</text>
+<text x="170" y="22" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="800" fill="#f59e0b" text-anchor="middle" letter-spacing="1.8">ÉGUA MANO! GAMER · WASM</text>
 </svg>

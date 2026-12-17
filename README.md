@@ -6,7 +6,7 @@
       <img src="assets/profile/header-left.svg" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
     </td>
     <td valign="middle" align="center">
-      <img src="assets/profile/console-top.svg" width="340" alt="LUCI-BOY ADVANCE" /><br/>
+      <img src="assets/profile/console-top.svg?v=2" width="340" alt="ÉGUA MANO! GAMER · WASM" /><br/>
       <a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/egua_mano.gif" width="340" alt="Égua Mano! Gamer — Clique para jogar" /></a><br/>
       <img src="assets/profile/console-bottom.svg" width="340" alt="Controles do console" />
     </td>
