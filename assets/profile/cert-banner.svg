@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 92" width="880" height="92" role="img">
 <title>Certificações e Formação</title>
-<rect x="1" y="1" width="878" height="90" rx="8" fill="#111625" stroke="#ffb703" stroke-opacity=".45" stroke-width="1.5"/>
-<rect x="1" y="1" width="6" height="90" rx="2" fill="#ffb703"/>
-<text x="28" y="32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ffb703" letter-spacing="2">ACHIEVEMENTS UNLOCKED // CLOUD &amp; ENGENHARIA</text>
+<rect x="1" y="1" width="878" height="90" rx="8" fill="#111622" stroke="#f59e0b" stroke-opacity=".4" stroke-width="1.5"/>
+<rect x="1" y="1" width="5" height="90" rx="2" fill="#f59e0b"/>
+<text x="28" y="32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#f59e0b" letter-spacing="2">CREDENCIAIS VERIFICADAS // CLOUD &amp; ENGENHARIA</text>
 <text x="28" y="58" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9">AWS Certified Cloud Practitioner (CLF-C02)  ·  AWS re/Start Graduate (300h)</text>
 <text x="28" y="78" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#94a3b8">+600h em Java/Spring Boot 3, Go, Angular, SQL (PostgreSQL/Oracle) e Linux Shell</text>
 </svg>

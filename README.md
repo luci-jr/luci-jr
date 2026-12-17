@@ -4,10 +4,10 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/lucivaldojr/"><img src="https://img.shields.io/badge/LINKEDIN-111625?style=for-the-badge&logo=linkedin&logoColor=00f5d4" alt="LinkedIn" /></a>
-<a href="https://portifolio.lucivaldo.cloud"><img src="https://img.shields.io/badge/PORTFÓLIO%20WEB-00f5d4?style=for-the-badge&logo=safari&logoColor=0b0e17" alt="Portfólio Web" /></a>
-<a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="https://img.shields.io/badge/JOGAR%20ÉGUA%20MANO!-ffb703?style=for-the-badge&logo=gamepad&logoColor=0b0e17" alt="Jogar Égua Mano! Gamer" /></a>
-<a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url"><img src="https://img.shields.io/badge/AWS%20CERTIFIED-111625?style=for-the-badge&logo=amazonaws&logoColor=ffb703" alt="AWS Certified Cloud Practitioner" /></a>
+<a href="https://www.linkedin.com/in/lucivaldojr/"><img src="https://img.shields.io/badge/LINKEDIN-111622?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+<a href="https://portifolio.lucivaldo.cloud"><img src="https://img.shields.io/badge/PORTFÓLIO%20WEB-111622?style=for-the-badge&logo=safari&logoColor=38bdf8" alt="Portfólio Web" /></a>
+<a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="https://img.shields.io/badge/JOGAR%20ÉGUA%20MANO!-111622?style=for-the-badge&logo=gamepad&logoColor=f59e0b" alt="Jogar Égua Mano! Gamer" /></a>
+<a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url"><img src="https://img.shields.io/badge/AWS%20CERTIFIED-111622?style=for-the-badge&logo=amazonaws&logoColor=f59e0b" alt="AWS Certified Cloud Practitioner" /></a>
 
 </div>
 
@@ -70,8 +70,10 @@
 ## <img src="assets/profile/title-stats.svg" width="880" alt="05 // Telemetria & Atividade" />
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=luci-jr&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b0e17&title_color=00f5d4&icon_color=ffb703&text_color=e2e8f0&border_color=1e293b" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=luci-jr&layout=compact&count_private=true&langs_count=10&bg_color=0b0e17&title_color=00f5d4&text_color=e2e8f0&border_color=1e293b" alt="Linguagens mais usadas" />
+  <img src="assets/profile/stats.svg" width="880" alt="Métricas públicas do GitHub" />
+</p>
+<p align="center">
+  <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
 
 <p align="center">

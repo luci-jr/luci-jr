@@ -2,32 +2,32 @@
 <title>Égua Mano! Gamer</title>
 <defs>
   <linearGradient id="beam" x1="0" x2="1">
-    <stop offset="0" stop-color="#ffb703" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#ffb703"/>
-    <stop offset="1" stop-color="#ffb703" stop-opacity="0"/>
+    <stop offset="0" stop-color="#f59e0b" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#f59e0b" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
   </linearGradient>
   <clipPath id="cc"><rect width="430" height="230" rx="8"/></clipPath>
 </defs>
-<rect x="1" y="1" width="428" height="228" rx="8" fill="#111625" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="1" y="1" width="428" height="228" rx="8" fill="#111622" stroke="#232a3b" stroke-width="1.5"/>
 <g clip-path="url(#cc)">
-  <rect x="-150" y="0" width="150" height="3" fill="url(#beam)">
+  <rect x="-150" y="0" width="150" height="2.5" fill="url(#beam)">
     <animate attributeName="x" values="-150;430;430" keyTimes="0;.6;1" dur="4.5s" repeatCount="indefinite"/>
   </rect>
 </g>
 
-  <path d="M2 10 V2 H10" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <path d="M420 2 H428 V10" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <path d="M2 220 V228 H10" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <path d="M420 228 H428 V220" fill="none" stroke="#ffb703" stroke-width="2"/>
-<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#ffb703" letter-spacing="2">JOGO 2D · WEBASSEMBLY · 60 FPS</text>
-<rect x="329.5" y="19" width="80.5" height="22" rx="4" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/>
-<circle cx="341.5" cy="30" r="3.5" fill="#4ade80">
+  <path d="M2 10 V2 H10" fill="none" stroke="#f59e0b" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M420 2 H428 V10" fill="none" stroke="#f59e0b" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M2 220 V228 H10" fill="none" stroke="#f59e0b" stroke-opacity=".75" stroke-width="1.8"/>
+  <path d="M420 228 H428 V220" fill="none" stroke="#f59e0b" stroke-opacity=".75" stroke-width="1.8"/>
+<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" letter-spacing="1.8">JOGO 2D · WEBASSEMBLY · 60 FPS</text>
+<rect x="329.5" y="19" width="80.5" height="22" rx="4" fill="#34d399" fill-opacity=".10" stroke="#34d399" stroke-opacity=".45"/>
+<circle cx="341.5" cy="30" r="3.5" fill="#34d399">
   <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
 </circle>
-<text x="351.5" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#4ade80">JOGÁVEL</text>
+<text x="351.5" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399">JOGÁVEL</text>
 <text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">Égua Mano! Gamer</text>
 <text x="24" y="100" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Arcade retrô ambientado em Belém do Pará.</text>
 <text x="24" y="122" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Engine em Go + Ebitengine, física AABB, zero-alloc</text>
 <text x="24" y="144" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">e síntese procedural de Carimbó 8-bit em tempo real.</text>
-<rect x="24" y="186" width="33" height="24" rx="4" fill="#ffb703" fill-opacity=".12" stroke="#ffb703" stroke-opacity=".45"/><text x="40.6" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#ffb703" text-anchor="middle">Go</text><rect x="65" y="186" width="94" height="24" rx="4" fill="#ffb703" fill-opacity=".12" stroke="#ffb703" stroke-opacity=".45"/><text x="112.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#ffb703" text-anchor="middle">Ebitengine</text><rect x="167" y="186" width="48" height="24" rx="4" fill="#ffb703" fill-opacity=".12" stroke="#ffb703" stroke-opacity=".45"/><text x="191.2" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#ffb703" text-anchor="middle">WASM</text><rect x="223" y="186" width="56" height="24" rx="4" fill="#ffb703" fill-opacity=".12" stroke="#ffb703" stroke-opacity=".45"/><text x="251.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#ffb703" text-anchor="middle">8-Bit</text>
+<rect x="24" y="186" width="33" height="24" rx="4" fill="#f59e0b" fill-opacity=".10" stroke="#f59e0b" stroke-opacity=".4"/><text x="40.6" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle">Go</text><rect x="65" y="186" width="94" height="24" rx="4" fill="#f59e0b" fill-opacity=".10" stroke="#f59e0b" stroke-opacity=".4"/><text x="112.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle">Ebitengine</text><rect x="167" y="186" width="48" height="24" rx="4" fill="#f59e0b" fill-opacity=".10" stroke="#f59e0b" stroke-opacity=".4"/><text x="191.2" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle">WASM</text><rect x="223" y="186" width="56" height="24" rx="4" fill="#f59e0b" fill-opacity=".10" stroke="#f59e0b" stroke-opacity=".4"/><text x="251.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle">8-Bit</text>
 </svg>
