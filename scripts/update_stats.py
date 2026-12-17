@@ -300,6 +300,11 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
     cells_svg, month_labels = [], []
     last_month = None
 
+    dur_s = 28.0
+    # 7 linhas em serpentina: cada linha dura ~0.125 do ciclo (0.00 -> 0.875)
+    # 0.875..0.93 pausa curta; 0.93..0.99 reseta todas as células; 0.99..1.00 recomeça
+    row_span = 0.125
+
     for wi, week in enumerate(weeks):
         x = ox + wi * step
         first_day = next((d for d in week if d is not None), None)
@@ -311,23 +316,23 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
                         f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{MONTHS_PT[m]}</text>'
                     )
                 last_month = m
-        t_eat = 0.04 + (wi / max(n_weeks - 1, 1)) * 0.72
-        t_eat_end = min(t_eat + 0.02, 0.80)
         for di, d in enumerate(week):
             if d is None:
                 continue
             y = oy + di * step
             lvl = min(d["level"], 4)
             col = LEVEL_COLORS[lvl]
-            if di in (2, 3, 4) and d["count"] > 0:
+            frac_x = wi / max(n_weeks - 1, 1)
+            if di % 2 == 1:
+                frac_x = 1.0 - frac_x
+            t_eat = di * row_span + frac_x * (row_span * 0.90)
+            t_eat = max(0.005, min(t_eat, 0.870))
+            t_eat_end = min(t_eat + 0.008, 0.880)
+
+            if d["count"] > 0:
                 anim = (
-                    f'<animate attributeName="opacity" values="1;1;0.12;0.12;1" '
-                    f'keyTimes="0;{t_eat:.3f};{t_eat_end:.3f};0.88;0.96" dur="14s" repeatCount="indefinite"/>'
-                )
-            elif lvl >= 3:
-                anim = (
-                    f'<animate attributeName="opacity" values="1;0.55;1" '
-                    f'dur="2.8s" begin="{wi * 0.03:.2f}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="opacity" values="1;1;0.10;0.10;1" '
+                    f'keyTimes="0;{t_eat:.4f};{t_eat_end:.4f};0.93;0.98" dur="{dur_s:.0f}s" repeatCount="indefinite"/>'
                 )
             else:
                 anim = ""
@@ -346,30 +351,69 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
         leg_svg.append(f'<rect x="{leg_x + i * 15}" y="188" width="11" height="11" rx="2.5" fill="{col}"/>')
     leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="198" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
 
-    pac_y = oy + 3 * step + size / 2
+    # Trajetória serpentina do Pac-Man (x_start=72, x_end=838)
+    x_l = ox - 4.0
+    x_r = ox + (n_weeks - 1) * step + size + 4.0
+    pac_kt = []
+    pac_vals = []
+    pac_flip_kt = []
+    pac_flip_vals = []
+    ghost_vals = []
+    for di in range(7):
+        py = oy + di * step + size / 2.0
+        t0 = di * row_span
+        t_sweep = t0 + row_span * 0.90
+        t_drop = t0 + row_span * 0.99
+        sx, ex = (x_l, x_r) if di % 2 == 0 else (x_r, x_l)
+        flip = "1,1" if di % 2 == 0 else "-1,1"
+        gx_s = sx - 36 if di % 2 == 0 else sx + 36
+        gx_e = ex - 36 if di % 2 == 0 else ex + 36
+
+        pac_kt.extend([f"{t0:.4f}", f"{t_sweep:.4f}"])
+        pac_vals.extend([f"{sx:.1f},{py:.1f}", f"{ex:.1f},{py:.1f}"])
+        ghost_vals.extend([f"{gx_s:.1f},{py:.1f}", f"{gx_e:.1f},{py:.1f}"])
+
+        pac_flip_kt.extend([f"{t0:.4f}", f"{t_drop:.4f}"])
+        pac_flip_vals.extend([flip, flip])
+
+    pac_kt.append("1.0000")
+    pac_vals.append(f"{x_l:.1f},{oy + size / 2.0:.1f}")
+    ghost_vals.append(f"{x_l - 36:.1f},{oy + size / 2.0:.1f}")
+    pac_flip_kt.append("1.0000")
+    pac_flip_vals.append("1,1")
+
+    kt_str = ";".join(pac_kt)
+    vals_str = ";".join(pac_vals)
+    gvals_str = ";".join(ghost_vals)
+    fkt_str = ";".join(pac_flip_kt)
+    fvals_str = ";".join(pac_flip_vals)
+
     pacman_svg = f"""
 <g clip-path="url(#gridClip)">
   <!-- Fantasminha ciano perseguindo -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="14,{pac_y:.1f}; 810,{pac_y:.1f}; 810,{pac_y:.1f}; 14,{pac_y:.1f}" keyTimes="0;0.76;0.88;1" dur="14s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.76;0.80;1" dur="14s" repeatCount="indefinite"/>
-    <path d="M-11,10 L-11,-3 A11,11 0 0,1 11,-3 L11,10 L7,6 L3.5,10 L0,6 L-3.5,10 L-7,6 Z" fill="{CYAN}" fill-opacity="0.9"/>
-    <circle cx="-4" cy="-3" r="2.6" fill="#ffffff"/>
-    <circle cx="4" cy="-3" r="2.6" fill="#ffffff"/>
-    <circle cx="-3" cy="-3" r="1.3" fill="#0a0d14"/>
-    <circle cx="5" cy="-3" r="1.3" fill="#0a0d14"/>
+    <animateTransform attributeName="transform" type="translate" values="{gvals_str}" keyTimes="{kt_str}" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.015;0.875;0.90;1" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
+    <path d="M-8,7 L-8,-2 A8,8 0 0,1 8,-2 L8,7 L5,4 L2,7 L0,4 L-2,7 L-5,4 Z" fill="{CYAN}" fill-opacity="0.9"/>
+    <circle cx="-3" cy="-2" r="2" fill="#ffffff"/>
+    <circle cx="3" cy="-2" r="2" fill="#ffffff"/>
+    <circle cx="-2.3" cy="-2" r="1" fill="#0a0d14"/>
+    <circle cx="3.7" cy="-2" r="1" fill="#0a0d14"/>
   </g>
-  <!-- Pac-Man comendo contribuições -->
+  <!-- Pac-Man comendo commit por commit em serpentina -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="64,{pac_y:.1f}; 860,{pac_y:.1f}; 860,{pac_y:.1f}; 64,{pac_y:.1f}" keyTimes="0;0.76;0.88;1" dur="14s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.76;0.80;1" dur="14s" repeatCount="indefinite"/>
-    <path d="M0,0 L-13,0 A13,13 0 1,1 13,0 Z" fill="{AMBER}">
-      <animateTransform attributeName="transform" type="rotate" values="0;-32;0" dur="0.32s" repeatCount="indefinite"/>
-    </path>
-    <path d="M0,0 L13,0 A13,13 0 1,1 -13,0 Z" fill="{AMBER}">
-      <animateTransform attributeName="transform" type="rotate" values="0;32;0" dur="0.32s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="2" cy="-6" r="2" fill="#0a0d14"/>
+    <animateTransform attributeName="transform" type="translate" values="{vals_str}" keyTimes="{kt_str}" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.875;0.90;0.97;1" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="{fvals_str}" keyTimes="{fkt_str}" dur="{dur_s:.0f}s" calcMode="discrete" repeatCount="indefinite"/>
+      <path d="M0,0 L-9,0 A9,9 0 1,1 9,0 Z" fill="{AMBER}">
+        <animateTransform attributeName="transform" type="rotate" values="0;-34;0" dur="0.28s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0,0 L9,0 A9,9 0 1,1 -9,0 Z" fill="{AMBER}">
+        <animateTransform attributeName="transform" type="rotate" values="0;34;0" dur="0.28s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="1.5" cy="-4.5" r="1.5" fill="#0a0d14"/>
+    </g>
   </g>
 </g>"""
 
