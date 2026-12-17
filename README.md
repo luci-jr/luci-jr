@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/luci-jr">
-  <img src="assets/profile-card.png" width="880" alt="Lucivaldo Junior — Desenvolvedor Back-end & Cloud" />
+  <img src="assets/profile-card.png?v=5" width="880" alt="Lucivaldo Junior — Desenvolvedor Back-end & Cloud" />
 </a>
 
 <br/><br/>
