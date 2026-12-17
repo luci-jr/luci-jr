@@ -3,7 +3,7 @@
 <table align="center">
   <tr>
     <td valign="middle">
-      <img src="assets/profile/header-left.svg?v=2" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
+      <img src="assets/profile/header-left.svg?v=3" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
     </td>
     <td valign="middle" align="center">
       <img src="assets/profile/console-top.svg?v=2" width="340" alt="ÉGUA MANO! GAMER · WASM" /><br/>
