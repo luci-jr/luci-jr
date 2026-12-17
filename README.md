@@ -88,11 +88,13 @@
 
 <p><em>Aberto a oportunidades Back-end (Go / Java) e DevOps Júnior, projetos e boas conversas sobre engenharia.</em></p>
 
-<a href="https://www.linkedin.com/in/lucivaldojr/">LinkedIn</a> ·
-<a href="https://portifolio.lucivaldo.cloud">Portfólio Web</a> ·
-<a href="https://wa.me/5591982687350">WhatsApp</a> ·
-<a href="https://discord.com/users/pequeno1987">Discord</a> ·
-<a href="mailto:lucivaldojr25@gmail.com">lucivaldojr25@gmail.com</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg" width="168" alt="LinkedIn — /in/lucivaldojr" /></a>
+  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg" width="168" alt="Portfólio Web — lucivaldo.cloud" /></a>
+  <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg" width="168" alt="WhatsApp — (91) 98268-7350" /></a>
+  <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg" width="168" alt="Discord — pequeno1987" /></a>
+  <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg" width="168" alt="E-mail — lucivaldojr25@gmail.com" /></a>
+</p>
 
 <br/><br/>
 
