@@ -15,8 +15,6 @@
 
 </div>
 
-<br/>
-
 ## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
 
 <p align="center">
@@ -27,28 +25,28 @@
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
-    <img src="assets/profile/cert-banner.svg" width="880" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
+    <img src="assets/profile/cert-banner.svg?v=11" width="880" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/profile/xp-dobem.svg?v=10" width="49%" alt="Dobem Tech — Desenvolvedor Back-end / DevOps" />
-  <img src="assets/profile/xp-cyberethic.svg?v=10" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
+  <img src="assets/profile/xp-dobem.svg?v=11" width="49%" alt="Dobem Tech — Desenvolvedor Back-end / DevOps" />
+  <img src="assets/profile/xp-cyberethic.svg?v=11" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
 </p>
 
 ## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
 
 <p align="center">
-  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=10" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
-  <a href="https://github.com/luci-jr/2lopes-sti"><img src="assets/profile/project-2lopes.svg?v=10" width="49%" alt="2Lopes STI — Plataforma SaaS Empresarial" /></a>
-  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=10" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
-  <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=10" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
+  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
+  <a href="https://github.com/luci-jr/2lopes-sti"><img src="assets/profile/project-2lopes.svg?v=11" width="49%" alt="2Lopes STI — Plataforma SaaS Empresarial" /></a>
+  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
+  <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=11" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
 </p>
 
 ## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
 
 <p align="center">
-  <img src="assets/profile/stack-card.svg" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
+  <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
 ## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
@@ -63,10 +61,10 @@
   <img src="assets/profile/heatmap.svg?v=7" width="880" alt="Contribuições no último ano — Snake Animation" />
 </p>
 <p align="center">
-  <img src="assets/coding.gif" width="880" alt="Mario Coding" />
+  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+  <img src="assets/coding.gif" width="880" alt="Mario Coding" />
 </p>
 
 ## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
@@ -82,8 +80,6 @@
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="146" alt="Discord — pequeno1987" /></a>
   <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="146" alt="E-mail — lucivaldojr25@gmail.com" /></a>
 </p>
-
-<br/><br/>
 
 <img src="assets/profile/footer.svg" width="100%" alt="Insert Coin to Connect — Obrigado pela visita!" />
 

@@ -259,7 +259,10 @@ def build_stats(total: int, active: int, repo_count: int, stars: int) -> str:
   <text x="{x + 18}" y="110" font-family="{SANS}" font-size="12" fill="{MUTED}">{sub}</text>""")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 130" width="880" height="130" role="img">
 <title>Métricas de github.com/{html.escape(USERNAME)}</title>
-{''.join(items)}
+  <defs><clipPath id="scClip"><rect width="880" height="130" rx="8"/></clipPath>
+  <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient></defs>
+  {''.join(items)}
+  <g clip-path="url(#scClip)"><rect x="0" y="-50" width="880" height="50" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 200" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
 
@@ -288,12 +291,15 @@ def build_langs(langs: list[tuple[str, float, str]], source: str) -> str:
 <title>Linguagens mais usadas</title>
 <defs>
   <clipPath id="barClip"><rect x="24" y="44" width="832" height="10" rx="5"/></clipPath>
+  <clipPath id="scClip"><rect width="880" height="124" rx="8"/></clipPath>
+  <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="878" height="122" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="28" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">LINGUAGENS MAIS USADAS</text>
 <text x="856" y="28" font-family="{MONO}" font-size="11.5" fill="{MUTED}" text-anchor="end">atualização automática · {html.escape(source)}</text>
 <g clip-path="url(#barClip)">{''.join(segs)}</g>
 {''.join(legend)}
+<g clip-path="url(#scClip)"><rect x="0" y="-50" width="880" height="50" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 190" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
 
@@ -461,6 +467,10 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img">
 <title>Contribuições no último ano em 3D: {fmt_int(total)}</title>
+<defs>
+  <clipPath id="scClip"><rect width="880" height="390" rx="8"/></clipPath>
+  <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
+</defs>
 <rect x="1" y="1" width="878" height="388" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO · 3D</text>
 <text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
@@ -481,6 +491,7 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
 {''.join(dlabels)}
 {''.join(month_labels)}
 {''.join(prisms)}
+<g clip-path="url(#scClip)"><rect x="0" y="-70" width="880" height="70" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 480" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
 

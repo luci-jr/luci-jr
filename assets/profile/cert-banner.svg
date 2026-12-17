@@ -5,4 +5,7 @@
 <text x="28" y="32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#f59e0b" letter-spacing="2">CREDENCIAIS VERIFICADAS // CLOUD &amp; ENGENHARIA</text>
 <text x="28" y="58" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#f1f5f9">AWS Certified Cloud Practitioner (CLF-C02)  ·  AWS re/Start Graduate (300h)</text>
 <text x="28" y="78" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#94a3b8">+600h em Java/Spring Boot 3, Go, Angular, SQL (PostgreSQL/Oracle) e Linux Shell</text>
+<defs><clipPath id="scClip"><rect width="880" height="92" rx="8"/></clipPath>
+<linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59e0b" stop-opacity="0"/><stop offset="1" stop-color="#f59e0b" stop-opacity=".09"/></linearGradient></defs>
+<g clip-path="url(#scClip)"><rect x="0" y="-45" width="880" height="45" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 157" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>
