@@ -18,7 +18,7 @@
 ## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
 
 <p align="center">
-  <img src="assets/profile/about-card.svg?v=9" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end Júnior, Cloud & DevOps" />
+  <img src="assets/profile/about-card.svg?v=12" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end e DevOps" />
 </p>
 
 ## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
