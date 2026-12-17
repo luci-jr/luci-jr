@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img">
-<title>Lucivaldo Junior — Desenvolvedor Back-end (Java 21 &amp; Go) | AWS Cloud &amp; DevOps</title>
+<title>Lucivaldo Junior — Dev + Gamer | Back-end Engineer &amp; Cloud</title>
 <defs>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
     <rect width="4" height="2" fill="#000" fill-opacity=".18"/>
@@ -13,8 +13,8 @@
     <stop offset="1" stop-color="#f59e0b"/>
   </linearGradient>
   <clipPath id="rv"><rect x="0" y="0" width="0" height="360"><animate attributeName="width" from="0" to="700" dur=".9s" begin=".1s" fill="freeze"/></rect></clipPath>
-  <clipPath id="screenClip"><rect x="754" y="64" width="380" height="202" rx="6"/></clipPath>
-  <clipPath id="ty0"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.080;0.220;0.245;1.000" values="0;437.4;437.4;0;0"/></rect></clipPath><clipPath id="ty1"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.250;0.330;0.470;0.495;1.000" values="0;0;417.8;417.8;0;0"/></rect></clipPath><clipPath id="ty2"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.500;0.580;0.720;0.745;1.000" values="0;0;427.6;427.6;0;0"/></rect></clipPath><clipPath id="ty3"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.750;0.830;0.970;1.000" values="0;0;408.0;408.0;0"/></rect></clipPath>
+  <clipPath id="screenClip"><rect x="758" y="68" width="372" height="170" rx="6"/></clipPath>
+  <clipPath id="ty0"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.080;0.220;0.245;1.000" values="0;408.0;408.0;0;0"/></rect></clipPath><clipPath id="ty1"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.250;0.330;0.470;0.495;1.000" values="0;0;359.0;359.0;0;0"/></rect></clipPath><clipPath id="ty2"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.500;0.580;0.720;0.745;1.000" values="0;0;329.6;329.6;0;0"/></rect></clipPath><clipPath id="ty3"><rect x="102" y="236" height="28" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" calcMode="linear" keyTimes="0.000;0.750;0.830;0.970;1.000" values="0;0;378.6;378.6;0"/></rect></clipPath>
 </defs>
 
 <rect width="1200" height="360" rx="10" fill="#0a0d14"/>
@@ -22,10 +22,10 @@
 <rect x="1.5" y="1.5" width="1197" height="357" rx="10" fill="none" stroke="#263147" stroke-width="2"/>
 
 <circle cx="52" cy="48" r="4.5" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.5s" repeatCount="indefinite"/></circle>
-<text x="66" y="52" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">~/luci-jr  ·  BELÉM-PA  ·  DISPONÍVEL</text>
+<text x="66" y="52" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1.2">PLAYER 1 · BELÉM-PA  ·  ONLINE</text>
 
-<rect x="44" y="74" width="224" height="22" rx="4" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".5"/>
-<text x="156" y="89" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle" letter-spacing="1.2">BACK-END &amp; CLOUD · 15+ ANOS OPS</text>
+<rect x="44" y="74" width="212" height="22" rx="4" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".5"/>
+<text x="150" y="89" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle" letter-spacing="1.2">BACK-END &amp; CLOUD · 15+ ANOS OPS</text>
 
 <g clip-path="url(#rv)">
   <text x="44" y="152" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="900" fill="url(#nameG)" letter-spacing="-1">LUCIVALDO JUNIOR</text>
@@ -33,71 +33,85 @@
 <rect x="46" y="168" width="160" height="3" fill="#38bdf8"/>
 <rect x="212" y="168" width="52" height="3" fill="#f59e0b"/>
 
-<text x="44" y="204" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13.5" font-weight="700" fill="#f59e0b" letter-spacing="1.4">BACK-END ENGINEER (JAVA 21 · GO 1.22+)  /  AWS &amp; DEVOPS</text>
+<text x="44" y="204" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" font-weight="700" fill="#f59e0b" letter-spacing="1.5">BACK-END ENGINEER (JAVA 21 · GO 1.22+)  /  AWS &amp; DEVOPS</text>
 
 <rect x="44" y="232" width="644" height="34" rx="4" fill="#111622" stroke="#263147" stroke-width="1.2"/>
 <text x="58" y="255" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15" font-weight="700" fill="#34d399">&gt;_</text>
-<g clip-path="url(#ty0)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">api: microsservicos Java 21 &amp; Spring Boot 3</text></g><g clip-path="url(#ty1)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">go: concorrencia em Go 1.22+ &amp; PostgreSQL</text></g><g clip-path="url(#ty2)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">cloud: AWS (EC2/S3/RDS/SQS) &amp; Docker Swarm</text></g><g clip-path="url(#ty3)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">ops: automacoes n8n, Redis &amp; agentes MCP</text></g>
+<g clip-path="url(#ty0)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">build: microsservicos Go 1.22+ &amp; Java 21</text></g><g clip-path="url(#ty1)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">deploy: Docker Swarm, Traefik &amp; AWS</text></g><g clip-path="url(#ty2)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">play: game 2D Go + WASM a 60 FPS</text></g><g clip-path="url(#ty3)"><text x="102" y="256" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15.5" fill="#f1f5f9">craft: agentes de IA &amp; servidores MCP</text></g>
 
-<text x="44" y="304" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" fill="#94a3b8" letter-spacing="1.3">AWS CERTIFIED  ·  DOCKER SWARM  ·  POSTGRESQL  ·  REDIS  ·  N8N</text>
+<text x="44" y="304" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" fill="#94a3b8" letter-spacing="1.4">AWS CERTIFIED  ·  JAVA 21 &amp; GO  ·  DOCKER SWARM  ·  POSTGRES &amp; REDIS</text>
 
+<rect x="734" y="26" width="420" height="308" rx="16" fill="#161d2e" stroke="#263147" stroke-width="2"/>
+<text x="944" y="50" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="800" fill="#94a3b8" text-anchor="middle" letter-spacing="2.5">LUCI-BOY ADVANCE · 64-BIT</text>
 
-  <rect x="734" y="26" width="420" height="308" rx="12" fill="#151c2c" stroke="#263147" stroke-width="2"/>
-  <text x="758" y="50" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="800" fill="#94a3b8" letter-spacing="1.8">CLOUD &amp; BACK-END MONITOR</text>
-  <circle cx="1114" cy="46" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
-  <circle cx="1128" cy="46" r="4" fill="#f59e0b"><animate attributeName="opacity" values=".3;1;.3" dur="1.9s" repeatCount="indefinite"/></circle>
-
-  <!-- Tela CRT -->
-  <rect x="754" y="64" width="380" height="202" rx="6" fill="#080c12" stroke="#263147" stroke-width="1.5"/>
+  <rect x="758" y="68" width="372" height="170" rx="6" fill="#080c12" stroke="#263147" stroke-width="1.5"/>
   <g clip-path="url(#screenClip)">
-    <!-- Cabeçalho da tela -->
-    <text x="770" y="86" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8">CLUSTER: DOCKER SWARM + TRAEFIK</text>
-    <text x="1118" y="86" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="end">UP 99.9%</text>
-    <line x1="770" y1="95" x2="1118" y2="95" stroke="#263147" stroke-width="1"/>
+    <!-- Estrelas piscando -->
+    <rect x="782" y="88" width="4" height="4" fill="#94a3b8"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></rect>
+    <rect x="858" y="94" width="4" height="4" fill="#38bdf8"><animate attributeName="opacity" values=".3;1;.3" dur="1.7s" repeatCount="indefinite"/></rect>
+    <rect x="1038" y="88" width="4" height="4" fill="#f59e0b"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></rect>
 
-    <!-- Arquitetura animada: Gateway -> Go/Java -> Postgres/Redis -> AWS -->
-    <rect x="774" y="114" width="84" height="44" rx="4" fill="#11192b" stroke="#38bdf8" stroke-width="1.3"/>
-    <text x="816" y="133" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8" text-anchor="middle">API REST</text>
-    <text x="816" y="148" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" fill="#94a3b8" text-anchor="middle">Go · Java</text>
+    <!-- HUD superior -->
+    <text x="774" y="88" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8">ÉGUA MANO! · WASM</text>
+    <text x="1114" y="88" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="end">60 FPS</text>
 
-    <rect x="902" y="114" width="84" height="44" rx="4" fill="#11192b" stroke="#f59e0b" stroke-width="1.3"/>
-    <text x="944" y="133" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#f59e0b" text-anchor="middle">DATA &amp; SQS</text>
-    <text x="944" y="148" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" fill="#94a3b8" text-anchor="middle">PG · Redis</text>
+    <!-- Silhueta pixelada estilo Ver-o-Peso / Belém ao fundo -->
+    <rect x="776" y="160" width="22" height="36" fill="#131c2e"/>
+    <rect x="802" y="148" width="32" height="48" fill="#162238"/>
+    <polygon points="802,148 818,136 834,148" fill="#1e2d4a"/>
+    <rect x="1044" y="152" width="28" height="44" fill="#162238"/>
+    <rect x="1076" y="164" width="24" height="32" fill="#131c2e"/>
 
-    <rect x="1030" y="114" width="84" height="44" rx="4" fill="#11192b" stroke="#34d399" stroke-width="1.3"/>
-    <text x="1072" y="133" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">AWS CLOUD</text>
-    <text x="1072" y="148" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="9.5" fill="#94a3b8" text-anchor="middle">EC2 · RDS</text>
+    <!-- Nuvem / Drone passando -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-40,0; 390,0" dur="9s" repeatCount="indefinite"/>
+      <rect x="760" y="112" width="28" height="8" rx="2" fill="#38bdf8" fill-opacity=".25"/>
+      <rect x="768" y="106" width="12" height="6" rx="2" fill="#38bdf8" fill-opacity=".35"/>
+    </g>
 
-    <!-- Conexões com pacotes de dados animados -->
-    <line x1="858" y1="136" x2="902" y2="136" stroke="#263147" stroke-width="2"/>
-    <circle cx="858" cy="136" r="3" fill="#38bdf8">
-      <animate attributeName="cx" values="858;902" dur="1.1s" repeatCount="indefinite"/>
-    </circle>
-    <line x1="986" y1="136" x2="1030" y2="136" stroke="#263147" stroke-width="2"/>
-    <circle cx="986" cy="136" r="3" fill="#f59e0b">
-      <animate attributeName="cx" values="986;1030" dur="1.1s" begin="0.4s" repeatCount="indefinite"/>
-    </circle>
+    <!-- Açaí / Moeda colecionável pulando -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="1.4s" repeatCount="indefinite"/>
+      <rect x="978" y="148" width="16" height="18" rx="4" fill="#c084fc"/>
+      <rect x="983" y="152" width="6" height="10" rx="2" fill="#f5d0fe"/>
+    </g>
 
-    <!-- Barras de Telemetria Retrô -->
-    <text x="774" y="188" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#94a3b8">JAVA 21 / SPRING BOOT 3</text>
-    <rect x="774" y="195" width="340" height="7" rx="2" fill="#131c2e"/>
-    <rect x="774" y="195" width="306" height="7" rx="2" fill="#38bdf8"/>
+    <!-- Projétil 8-bit disparando -->
+    <rect x="904" y="166" width="12" height="5" rx="2" fill="#f59e0b">
+      <animate attributeName="x" values="904;1130" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
 
-    <text x="774" y="218" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#94a3b8">GO 1.22+ · CONCORRÊNCIA &amp; ACID</text>
-    <rect x="774" y="225" width="340" height="7" rx="2" fill="#131c2e"/>
-    <rect x="774" y="225" width="292" height="7" rx="2" fill="#f59e0b"/>
+    <!-- Herói pixel-art correndo/pulando -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="0.7s" repeatCount="indefinite"/>
+      <rect x="876" y="144" width="24" height="20" fill="#38bdf8"/>
+      <rect x="880" y="150" width="18" height="8" fill="#080c12"/>
+      <rect x="884" y="152" width="4" height="4" fill="#34d399"/>
+      <rect x="892" y="152" width="4" height="4" fill="#34d399"/>
+      <rect x="874" y="164" width="28" height="22" fill="#f59e0b"/>
+      <rect x="882" y="168" width="12" height="8" fill="#f1f5f9"/>
+      <rect x="876" y="186" width="8" height="10" fill="#f1f5f9"/>
+      <rect x="892" y="186" width="8" height="10" fill="#f1f5f9"/>
+    </g>
 
-    <text x="774" y="248" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" fill="#94a3b8">AWS · DOCKER SWARM · POSTGRESQL</text>
-    <rect x="774" y="255" width="340" height="7" rx="2" fill="#131c2e"/>
-    <rect x="774" y="255" width="318" height="7" rx="2" fill="#34d399"/>
-
-    <rect x="754" y="64" width="380" height="202" fill="url(#scan)" opacity=".45"/>
+    <!-- Chão arcade -->
+    <rect x="758" y="196" width="372" height="6" fill="#38bdf8" fill-opacity=".8"/>
+    <rect x="758" y="202" width="372" height="36" fill="#0f172a"/>
+    <text x="944" y="224" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f59e0b" text-anchor="middle" letter-spacing="1.5">&lt; DEV + GAMER MODE ON /&gt;</text>
+    <rect x="758" y="68" width="372" height="170" fill="url(#scan)" opacity=".5"/>
   </g>
 
-  <!-- Rodapé físico do Monitor CRT -->
-  <rect x="754" y="280" width="170" height="24" rx="4" fill="#111622" stroke="#263147" stroke-width="1.2"/>
-  <text x="839" y="296" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#f59e0b" text-anchor="middle">AWS CLF-C02 CERTIFIED</text>
-  <rect x="936" y="280" width="198" height="24" rx="4" fill="#111622" stroke="#263147" stroke-width="1.2"/>
-  <text x="1035" y="296" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#38bdf8" text-anchor="middle">BELÉM-PA · REMOTO / HÍBRIDO</text>
+
+  <rect x="786" y="270" width="14" height="38" rx="2" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+  <rect x="774" y="282" width="38" height="14" rx="2" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+  <circle cx="793" cy="289" r="3.5" fill="#94a3b8" fill-opacity=".4"/>
+  <rect x="894" y="284" width="34" height="10" rx="5" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+  <text x="911" y="308" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" fill="#94a3b8" text-anchor="middle">SELECT</text>
+  <rect x="942" y="284" width="34" height="10" rx="5" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+  <text x="959" y="308" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="9" fill="#94a3b8" text-anchor="middle">START</text>
+  <circle cx="1058" cy="296" r="13" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="1058" y="300" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="800" fill="#38bdf8" text-anchor="middle">B</text>
+  <circle cx="1096" cy="278" r="13" fill="#f59e0b" fill-opacity=".18" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1096" y="282" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="800" fill="#f59e0b" text-anchor="middle">A</text>
 
 </svg>
