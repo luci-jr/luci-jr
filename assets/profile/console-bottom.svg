@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 68" width="340" height="68" role="img">
+<title>Controles</title>
+<path d="M1,0 H339 V56 A11,11 0 0 1 328,67 H12 A11,11 0 0 1 1,56 Z" fill="#161d2e" stroke="#263147" stroke-width="1.5"/>
+<rect x="44" y="16" width="12" height="34" rx="2" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+<rect x="33" y="27" width="34" height="12" rx="2" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+<circle cx="50" cy="33" r="3" fill="#94a3b8" fill-opacity=".4"/>
+<rect x="132" y="29" width="28" height="8" rx="4" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+<text x="146" y="50" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" fill="#94a3b8" text-anchor="middle">SELECT</text>
+<rect x="174" y="29" width="28" height="8" rx="4" fill="#0d121d" stroke="#263147" stroke-width="1.2"/>
+<text x="188" y="50" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="8" fill="#94a3b8" text-anchor="middle">START</text>
+<circle cx="266" cy="40" r="11" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="266" y="44" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="800" fill="#38bdf8" text-anchor="middle">B</text>
+<circle cx="298" cy="24" r="11" fill="#f59e0b" fill-opacity=".18" stroke="#f59e0b" stroke-width="1.5"/>
+<text x="298" y="28" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10" font-weight="800" fill="#f59e0b" text-anchor="middle">A</text>
+</svg>
