@@ -300,11 +300,6 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
     cells_svg, month_labels = [], []
     last_month = None
 
-    dur_s = 28.0
-    # 7 linhas em serpentina: cada linha dura ~0.125 do ciclo (0.00 -> 0.875)
-    # 0.875..0.93 pausa curta; 0.93..0.99 reseta todas as células; 0.99..1.00 recomeça
-    row_span = 0.125
-
     for wi, week in enumerate(weeks):
         x = ox + wi * step
         first_day = next((d for d in week if d is not None), None)
@@ -322,18 +317,14 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
             y = oy + di * step
             lvl = min(d["level"], 4)
             col = LEVEL_COLORS[lvl]
-            frac_x = wi / max(n_weeks - 1, 1)
-            if di % 2 == 1:
-                frac_x = 1.0 - frac_x
-            t_eat = di * row_span + frac_x * (row_span * 0.90)
-            t_eat = max(0.005, min(t_eat, 0.870))
-            t_eat_end = min(t_eat + 0.008, 0.880)
-
-            if d["count"] > 0:
+            delay = wi * 0.018
+            if lvl >= 3:
                 anim = (
-                    f'<animate attributeName="opacity" values="1;1;0.10;0.10;1" '
-                    f'keyTimes="0;{t_eat:.4f};{t_eat_end:.4f};0.93;0.98" dur="{dur_s:.0f}s" repeatCount="indefinite"/>'
+                    f'<animate attributeName="opacity" values="0;1;0.55;1" '
+                    f'keyTimes="0;0.15;0.6;1" dur="3.2s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
                 )
+            elif d["count"] > 0:
+                anim = f'<animate attributeName="opacity" from="0.15" to="1" dur="0.4s" begin="{delay:.2f}s" fill="freeze"/>'
             else:
                 anim = ""
             cells_svg.append(
@@ -351,76 +342,15 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
         leg_svg.append(f'<rect x="{leg_x + i * 15}" y="188" width="11" height="11" rx="2.5" fill="{col}"/>')
     leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="198" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
 
-    # Trajetória serpentina do Pac-Man (x_start=72, x_end=838)
-    x_l = ox - 4.0
-    x_r = ox + (n_weeks - 1) * step + size + 4.0
-    pac_kt = []
-    pac_vals = []
-    pac_flip_kt = []
-    pac_flip_vals = []
-    ghost_vals = []
-    for di in range(7):
-        py = oy + di * step + size / 2.0
-        t0 = di * row_span
-        t_sweep = t0 + row_span * 0.90
-        t_drop = t0 + row_span * 0.99
-        sx, ex = (x_l, x_r) if di % 2 == 0 else (x_r, x_l)
-        flip = "1,1" if di % 2 == 0 else "-1,1"
-        gx_s = sx - 36 if di % 2 == 0 else sx + 36
-        gx_e = ex - 36 if di % 2 == 0 else ex + 36
-
-        pac_kt.extend([f"{t0:.4f}", f"{t_sweep:.4f}"])
-        pac_vals.extend([f"{sx:.1f},{py:.1f}", f"{ex:.1f},{py:.1f}"])
-        ghost_vals.extend([f"{gx_s:.1f},{py:.1f}", f"{gx_e:.1f},{py:.1f}"])
-
-        pac_flip_kt.extend([f"{t0:.4f}", f"{t_drop:.4f}"])
-        pac_flip_vals.extend([flip, flip])
-
-    pac_kt.append("1.0000")
-    pac_vals.append(f"{x_l:.1f},{oy + size / 2.0:.1f}")
-    ghost_vals.append(f"{x_l - 36:.1f},{oy + size / 2.0:.1f}")
-    pac_flip_kt.append("1.0000")
-    pac_flip_vals.append("1,1")
-
-    kt_str = ";".join(pac_kt)
-    vals_str = ";".join(pac_vals)
-    gvals_str = ";".join(ghost_vals)
-    fkt_str = ";".join(pac_flip_kt)
-    fvals_str = ";".join(pac_flip_vals)
-
-    pacman_svg = f"""
-<g clip-path="url(#gridClip)">
-  <!-- Fantasminha ciano perseguindo -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="{gvals_str}" keyTimes="{kt_str}" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.015;0.875;0.90;1" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
-    <path d="M-8,7 L-8,-2 A8,8 0 0,1 8,-2 L8,7 L5,4 L2,7 L0,4 L-2,7 L-5,4 Z" fill="{CYAN}" fill-opacity="0.9"/>
-    <circle cx="-3" cy="-2" r="2" fill="#ffffff"/>
-    <circle cx="3" cy="-2" r="2" fill="#ffffff"/>
-    <circle cx="-2.3" cy="-2" r="1" fill="#0a0d14"/>
-    <circle cx="3.7" cy="-2" r="1" fill="#0a0d14"/>
-  </g>
-  <!-- Pac-Man comendo commit por commit em serpentina -->
-  <g>
-    <animateTransform attributeName="transform" type="translate" values="{vals_str}" keyTimes="{kt_str}" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.875;0.90;0.97;1" dur="{dur_s:.0f}s" repeatCount="indefinite"/>
-    <g>
-      <animateTransform attributeName="transform" type="scale" values="{fvals_str}" keyTimes="{fkt_str}" dur="{dur_s:.0f}s" calcMode="discrete" repeatCount="indefinite"/>
-      <path d="M0,0 L-9,0 A9,9 0 1,1 9,0 Z" fill="{AMBER}">
-        <animateTransform attributeName="transform" type="rotate" values="0;-34;0" dur="0.28s" repeatCount="indefinite"/>
-      </path>
-      <path d="M0,0 L9,0 A9,9 0 1,1 -9,0 Z" fill="{AMBER}">
-        <animateTransform attributeName="transform" type="rotate" values="0;34;0" dur="0.28s" repeatCount="indefinite"/>
-      </path>
-      <circle cx="1.5" cy="-4.5" r="1.5" fill="#0a0d14"/>
-    </g>
-  </g>
-</g>"""
-
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
 <title>Contribuições no último ano: {fmt_int(total)}</title>
 <defs>
-  <clipPath id="gridClip"><rect x="66" y="66" width="784" height="114" rx="4"/></clipPath>
+  <linearGradient id="scanBar" x1="0" x2="1">
+    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
+    <stop offset=".5" stop-color="{CYAN}" stop-opacity=".16"/>
+    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="gridClip"><rect x="70" y="70" width="772" height="106" rx="4"/></clipPath>
 </defs>
 <rect x="1" y="1" width="878" height="212" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
@@ -428,7 +358,35 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
 {''.join(month_labels)}
 {''.join(dlabels)}
 {''.join(cells_svg)}
-{pacman_svg}
+<g clip-path="url(#gridClip)">
+  <rect x="-80" y="70" width="80" height="106" fill="url(#scanBar)">
+    <animate attributeName="x" values="-80;860;860" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+{''.join(leg_svg)}
+</svg>"""
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
+<title>Contribuições no último ano: {fmt_int(total)}</title>
+<defs>
+  <linearGradient id="scanBar" x1="0" x2="1">
+    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
+    <stop offset=".5" stop-color="{CYAN}" stop-opacity=".16"/>
+    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="gridClip"><rect x="70" y="70" width="772" height="106" rx="4"/></clipPath>
+</defs>
+<rect x="1" y="1" width="878" height="212" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
+<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
+<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
+{''.join(month_labels)}
+{''.join(dlabels)}
+{''.join(cells_svg)}
+<g clip-path="url(#gridClip)">
+  <rect x="-80" y="70" width="80" height="106" fill="url(#scanBar)">
+    <animate attributeName="x" values="-80;860;860" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
 {''.join(leg_svg)}
 </svg>"""
 

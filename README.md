@@ -76,7 +76,7 @@
   <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg?v=3" width="880" alt="Contribuições no último ano" />
+  <img src="assets/profile/heatmap.svg?v=4" width="880" alt="Contribuições no último ano" />
 </p>
 <p align="center">
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
