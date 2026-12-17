@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 202" width="880" height="202" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" height="326" role="img">
 <title>Sobre Lucivaldo Junior — Desenvolvedor Back-end Júnior</title>
-<rect x="1" y="1" width="878" height="200" rx="8" fill="#111622" stroke="#232a3b" stroke-width="1.5"/>
-<path d="M2 12 V2 H12" fill="none" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.8"/>
-<path d="M868 2 H878 V12" fill="none" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.8"/>
-<path d="M2 190 V200 H12" fill="none" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.8"/>
-<path d="M868 200 H878 V190" fill="none" stroke="#38bdf8" stroke-opacity=".75" stroke-width="1.8"/>
-<text x="28" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#f59e0b" letter-spacing="1.6">BACK-END JÚNIOR · DEVOPS/SRE JÚNIOR · BELÉM-PA / REMOTO</text>
-<text x="852" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#34d399" text-anchor="end">INÍCIO IMEDIATO</text>
-<text x="28" y="68" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="700" fill="#f1f5f9">Desenvolvedor Back-end Júnior de Belém, PA, em transição de carreira para a tecnologia.</text>
-<text x="28" y="93" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#cbd5e1">Em tech construo minha trajetória como Júnior — e é uma vaga Back-end Júnior ou</text>
-<text x="28" y="118" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#cbd5e1">DevOps/SRE Júnior que eu busco (remoto Brasil ou híbrido/presencial em Belém, início imediato).</text>
-<text x="28" y="143" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#cbd5e1">Atuei na Dobem Tech e Cyberethic com APIs REST (Java, Spring Boot e Go), AWS, Docker,</text>
-<text x="28" y="168" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="400" fill="#cbd5e1">Linux, PostgreSQL, MySQL e n8n. Sou AWS Certified Cloud Practitioner e AWS re/Start.</text>
+<rect x="1" y="1" width="878" height="324" rx="8" fill="#111622" stroke="#232a3b" stroke-width="1.5"/>
+
+  <defs>
+    <linearGradient id="waveDown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect width="880" height="326" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="-120" width="880" height="120" fill="url(#waveDown)">
+      <animate attributeName="y" values="-120;366" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <path d="M2 12 V2 H12" fill="none" stroke="#38bdf8" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M868 2 H878 V12" fill="none" stroke="#38bdf8" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M2 314 V324 H12" fill="none" stroke="#38bdf8" stroke-opacity=".7" stroke-width="1.6"/>
+  <path d="M868 324 H878 V314" fill="none" stroke="#38bdf8" stroke-opacity=".7" stroke-width="1.6"/>
+<text x="32" y="42" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9">Desenvolvedor Back-end Júnior de Belém, PA, em transição de carreira para a tecnologia.</text>
+<text x="32" y="68" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">Trago mais de 15 anos de liderança operacional, mas em tech construo minha trajetória</text>
+<text x="32" y="94" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">como Júnior — aplicando disciplina, calma sob pressão e foco em entregas reais.</text>
+<line x1="32" y1="126" x2="848" y2="126" stroke="#232a3b" stroke-width="1.5"/>
+<rect x="32" y="124.5" width="54" height="3" rx="1.5" fill="#38bdf8"/>
+<polygon points="34,170 39,174 34,178 29,174" fill="#38bdf8"/><text x="50" y="178" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.2">BUSCANDO</text><text x="186" y="178" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Desenvolvedor Back-end Júnior ou DevOps / SRE Júnior</text><polygon points="34,199 39,203 34,207 29,203" fill="#c084fc"/><text x="50" y="207" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#c084fc" letter-spacing="1.2">EXPERIÊNCIA</text><text x="186" y="207" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Dobem Tech e Cyberethic — APIs REST (Java, Spring Boot e Go), AWS e Docker</text><polygon points="34,228 39,232 34,236 29,232" fill="#34d399"/><text x="50" y="236" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#34d399" letter-spacing="1.2">CERTIFICAÇÃO</text><text x="186" y="236" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">AWS Certified Cloud Practitioner · AWS re/Start (Escola da Nuvem)</text><polygon points="34,257 39,261 34,265 29,261" fill="#f59e0b"/><text x="50" y="265" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#f59e0b" letter-spacing="1.2">STACK CORE</text><text x="186" y="265" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Java 21 · Spring Boot 3 · Go · PostgreSQL · Docker · AWS · Linux · n8n</text><polygon points="34,286 39,290 34,294 29,290" fill="#38bdf8"/><text x="50" y="294" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#38bdf8" letter-spacing="1.2">DISPONÍVEL</text><text x="186" y="294" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Remoto (todo o Brasil) ou Híbrido / Presencial (Belém, PA) · Início imediato</text>
 </svg>
