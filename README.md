@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile/header.svg" width="100%" alt="Lucivaldo Junior — Back-end Engineer (Go · Java) | AWS Cloud & DevOps" />
+<img src="assets/profile/header.svg?v=3" width="100%" alt="Lucivaldo Junior — Back-end Engineer (Go · Java) | AWS Cloud & DevOps" />
 
 <br/><br/>
 
@@ -76,7 +76,7 @@
   <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+  <img src="assets/profile/heatmap.svg?v=3" width="880" alt="Contribuições no último ano" />
 </p>
 <p align="center">
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
@@ -89,11 +89,11 @@
 <p><em>Aberto a oportunidades Back-end (Go / Java) e DevOps Júnior, projetos e boas conversas sobre engenharia.</em></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg" width="168" alt="LinkedIn — /in/lucivaldojr" /></a>
-  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg" width="168" alt="Portfólio Web — lucivaldo.cloud" /></a>
-  <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg" width="168" alt="WhatsApp — (91) 98268-7350" /></a>
-  <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg" width="168" alt="Discord — pequeno1987" /></a>
-  <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg" width="168" alt="E-mail — lucivaldojr25@gmail.com" /></a>
+  <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg?v=3" width="146" alt="LinkedIn — /in/lucivaldojr" /></a>
+  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg?v=3" width="146" alt="Portfólio Web — lucivaldo.cloud" /></a>
+  <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg?v=3" width="146" alt="WhatsApp — (91) 98268-7350" /></a>
+  <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="146" alt="Discord — pequeno1987" /></a>
+  <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="146" alt="E-mail — lucivaldojr25@gmail.com" /></a>
 </p>
 
 <br/><br/>
