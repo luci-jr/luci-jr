@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile/header.svg?v=3" width="100%" alt="Lucivaldo Junior — Back-end Engineer (Go · Java) | AWS Cloud & DevOps" />
+<img src="assets/profile/header.svg?v=4" width="100%" alt="Lucivaldo Junior — Back-end Engineer (Java 21 · Go 1.22+) | AWS Cloud & DevOps" />
 
 <br/><br/>
 
