@@ -17,13 +17,13 @@
 
 <br/>
 
-## <img src="assets/profile/title-about.svg?v=7" width="880" alt="01 // Sobre" />
+## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
 
 <p align="center">
-  <img src="assets/profile/about-card.svg?v=8" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end Júnior, Cloud & DevOps" />
+  <img src="assets/profile/about-card.svg?v=9" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end Júnior, Cloud & DevOps" />
 </p>
 
-## <img src="assets/profile/title-xp.svg?v=7" width="880" alt="02 // Credenciais & Experiência" />
+## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
@@ -36,7 +36,7 @@
   <img src="assets/profile/xp-cyberethic.svg?v=8" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
 </p>
 
-## <img src="assets/profile/title-projects.svg?v=7" width="880" alt="03 // Projetos em Destaque" />
+## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
 
 <p align="center">
   <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=8" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
@@ -45,13 +45,13 @@
   <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=8" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
 </p>
 
-## <img src="assets/profile/title-stack.svg?v=7" width="880" alt="04 // Arsenal Tech" />
+## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
 
 <p align="center">
   <img src="assets/profile/stack-card.svg" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
-## <img src="assets/profile/title-stats.svg?v=7" width="880" alt="05 // Telemetria & Atividade" />
+## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
 
 <p align="center">
   <img src="assets/profile/stats.svg" width="880" alt="Métricas públicas do GitHub" />
@@ -69,7 +69,7 @@
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
 </p>
 
-## <img src="assets/profile/title-contact.svg?v=7" width="880" alt="06 // Contato" />
+## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
 
 <div align="center">
 
