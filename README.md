@@ -52,14 +52,6 @@
   <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
 </p>
 
-<p align="center">
-  <a href="https://luci-jr.github.io/egua-mano_gamer/">
-    <img src="assets/egua_mano.gif" width="760" alt="Gameplay Égua Mano! Gamer — Clique para jogar no navegador" />
-  </a>
-  <br/>
-  <sub>🕹️ <b>Égua Mano! Gamer</b> rodando em WebAssembly a 60 FPS — clique na tela acima para jogar direto no navegador.</sub>
-</p>
-
 ## <img src="assets/profile/title-stack.svg?v=7" width="880" alt="04 // Arsenal Tech" />
 
 <p align="center">
@@ -76,6 +68,9 @@
 </p>
 <p align="center">
   <img src="assets/profile/heatmap.svg?v=7" width="880" alt="Contribuições no último ano — Snake Animation" />
+</p>
+<p align="center">
+  <img src="assets/coding.gif" width="880" alt="Mario Coding" />
 </p>
 <p align="center">
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
