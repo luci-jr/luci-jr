@@ -58,7 +58,7 @@
   <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg?v=7" width="880" alt="Contribuições no último ano — Snake Animation" />
+  <img src="assets/profile/heatmap.svg?v=13" width="880" alt="Contribuições no último ano — Snake Animation" />
 </p>
 <p align="center">
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />

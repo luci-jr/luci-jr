@@ -362,6 +362,10 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 234" width="880" height="234" role="img">
 <title>Contribuições no último ano: {fmt_int(total)}</title>
 {snake_style}
+<defs>
+  <clipPath id="scClip"><rect width="880" height="234" rx="8"/></clipPath>
+  <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
+</defs>
 <rect x="1" y="1" width="878" height="232" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
 <text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
@@ -369,6 +373,7 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
 {''.join(dlabels)}
 {grid_content}
 {''.join(leg_svg)}
+<g clip-path="url(#scClip)"><rect x="0" y="-60" width="880" height="60" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 310" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
