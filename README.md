@@ -54,20 +54,8 @@
 ## <img src="assets/profile/title-stack.svg" width="880" alt="04 // Arsenal Tech" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,java,spring,ts,js,angular,nestjs,prisma,postgres,redis,mysql,firebase,aws,docker,linux,bash,git,githubactions,nginx,postman&theme=dark&perline=10" alt="Stack Principal: Go, Java, Spring, TypeScript, JavaScript, Angular, NestJS, Prisma, PostgreSQL, Redis, MySQL, Firebase, AWS, Docker, Linux, Bash, Git, GitHub Actions, Nginx, Postman" />
+  <img src="assets/profile/stack-card.svg" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
-
-◆ **LINGUAGENS & CONCORRÊNCIA**<br>
-<kbd>Go 1.22+</kbd> <kbd>Java 17/21 LTS</kbd> <kbd>SQL</kbd> <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Bash / Shell</kbd>
-
-◆ **BACK-END, ARQUITETURA & IA**<br>
-<kbd>Spring Boot 3</kbd> <kbd>Spring Data JPA</kbd> <kbd>Spring Security</kbd> <kbd>Uber Fx</kbd> <kbd>NestJS</kbd> <kbd>Prisma ORM</kbd> <kbd>Keycloak (OIDC/JWT)</kbd> <kbd>MCP (Model Context Protocol)</kbd> <kbd>n8n</kbd>
-
-◆ **CLOUD, CONTAINERS & BANCO DE DADOS**<br>
-<kbd>AWS (EC2, S3, RDS, IAM, VPC, SQS FIFO)</kbd> <kbd>Docker</kbd> <kbd>Docker Swarm</kbd> <kbd>Traefik v2</kbd> <kbd>PostgreSQL 16/18</kbd> <kbd>Redis</kbd> <kbd>Nginx</kbd> <kbd>Linux Ubuntu</kbd>
-
-◆ **FRONT-END & GAME DEV**<br>
-<kbd>Angular 21/22+ (Signals)</kbd> <kbd>RxJS</kbd> <kbd>Ebitengine v2</kbd> <kbd>WebAssembly (WASM)</kbd> <kbd>Firebase</kbd>
 
 ## <img src="assets/profile/title-stats.svg" width="880" alt="05 // Telemetria & Atividade" />
 
