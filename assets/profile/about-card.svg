@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img">
+<title>Sobre Lucivaldo Junior</title>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" fill-opacity=".14"/></pattern>
+</defs>
+<rect x="1" y="1" width="878" height="194" rx="8" fill="#111625" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="1" y="1" width="878" height="194" rx="8" fill="url(#scan)"/>
+
+  <path d="M2 12 V2 H12" fill="none" stroke="#00f5d4" stroke-width="2"/>
+  <path d="M868 2 H878 V12" fill="none" stroke="#00f5d4" stroke-width="2"/>
+  <path d="M2 184 V194 H12" fill="none" stroke="#00f5d4" stroke-width="2"/>
+  <path d="M868 194 H878 V184" fill="none" stroke="#00f5d4" stroke-width="2"/>
+<text x="28" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" font-weight="700" fill="#ffb703" letter-spacing="2">SYSTEM.PROFILE :: BELÉM - PA · REMOTO / HÍBRIDO</text>
+<text x="28" y="66" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#f1f5f9">Desenvolvedor Back-end focado em Go (1.22+), Java 21 (Spring Boot 3), sistemas distribuídos</text>
+<text x="28" y="90" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#f1f5f9">e infraestrutura Cloud/DevOps (AWS, Docker Swarm, Traefik, PostgreSQL &amp; Redis).</text>
+<text x="28" y="114" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">Atuo também com automação corporativa (n8n) e engenharia de agentes de IA com MCP.</text>
+<text x="28" y="138" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">Antes da engenharia, liderei cozinhas por 15+ anos sob pressão extrema — bagagem que me deu</text>
+<text x="28" y="162" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#cbd5e1">calma em incidentes críticos, disciplina operacional e foco absoluto em entrega.</text>
+</svg>

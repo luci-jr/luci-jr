@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img">
+<title>Obrigado pela visita</title>
+<defs>
+  <linearGradient id="fg" x1="0" x2="1">
+    <stop offset="0" stop-color="#00f5d4"/>
+    <stop offset=".5" stop-color="#ffb703"/>
+    <stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="98" rx="8" fill="#0b0e17" stroke="#1e293b" stroke-width="1.5"/>
+
+  <path d="M2 12 V2 H12" fill="none" stroke="#ffb703" stroke-width="2"/>
+  <path d="M1188 2 H1198 V12" fill="none" stroke="#ffb703" stroke-width="2"/>
+  <path d="M2 88 V98 H12" fill="none" stroke="#ffb703" stroke-width="2"/>
+  <path d="M1188 98 H1198 V88" fill="none" stroke="#ffb703" stroke-width="2"/>
+<rect x="240" y="22" width="720" height="3" fill="url(#fg)"/>
+<text x="600" y="56" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="16" font-weight="800" fill="#f1f5f9" text-anchor="middle" letter-spacing="3">INSERT COIN TO CONNECT  ·  OBRIGADO PELA VISITA!</text>
+<text x="600" y="80" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12" fill="#94a3b8" text-anchor="middle" letter-spacing="2">BELÉM, PARÁ — BRASIL  ·  GITHUB.COM/LUCI-JR</text>
+</svg>

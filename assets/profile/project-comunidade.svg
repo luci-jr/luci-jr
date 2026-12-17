@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 230" width="430" height="230" role="img">
+<title>Comunidade Tech</title>
+<defs>
+  <linearGradient id="beam" x1="0" x2="1">
+    <stop offset="0" stop-color="#f472b6" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#f472b6"/>
+    <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cc"><rect width="430" height="230" rx="8"/></clipPath>
+</defs>
+<rect x="1" y="1" width="428" height="228" rx="8" fill="#111625" stroke="#1e293b" stroke-width="1.5"/>
+<g clip-path="url(#cc)">
+  <rect x="-150" y="0" width="150" height="3" fill="url(#beam)">
+    <animate attributeName="x" values="-150;430;430" keyTimes="0;.6;1" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+  <path d="M2 10 V2 H10" fill="none" stroke="#f472b6" stroke-width="2"/>
+  <path d="M420 2 H428 V10" fill="none" stroke="#f472b6" stroke-width="2"/>
+  <path d="M2 220 V228 H10" fill="none" stroke="#f472b6" stroke-width="2"/>
+  <path d="M420 228 H428 V220" fill="none" stroke="#f472b6" stroke-width="2"/>
+<text x="24" y="36" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f472b6" letter-spacing="2">CURADORIA TECH · WEB APP</text>
+<rect x="337.0" y="19" width="73.0" height="22" rx="4" fill="#4ade80" fill-opacity=".12" stroke="#4ade80" stroke-opacity=".5"/>
+<circle cx="349.0" cy="30" r="3.5" fill="#4ade80">
+  <animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/>
+</circle>
+<text x="359.0" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#4ade80">ONLINE</text>
+<text x="24" y="70" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">Comunidade Tech</text>
+<text x="24" y="100" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">Portal retrô para guiar iniciantes em TI com</text>
+<text x="24" y="122" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">trilhas de Linux, WSL2, macOS e mural comunitário.</text>
+<text x="24" y="144" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#cbd5e1">SPA reativa com Signals e persistência NoSQL.</text>
+<rect x="24" y="186" width="94" height="24" rx="4" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="71.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f472b6" text-anchor="middle">Angular 21</text><rect x="126" y="186" width="94" height="24" rx="4" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="173.0" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f472b6" text-anchor="middle">TypeScript</text><rect x="228" y="186" width="79" height="24" rx="4" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="267.4" y="202" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f472b6" text-anchor="middle">Firebase</text>
+</svg>
