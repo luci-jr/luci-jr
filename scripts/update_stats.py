@@ -70,6 +70,9 @@ def fetch_graphql(username: str, token: str) -> dict | None:
     query = """
     query($login: String!) {
       user(login: $login) {
+        publicRepos: repositories(first: 100, isFork: false, ownerAffiliations: OWNER, privacy: PUBLIC) {
+          totalCount
+        }
         repositories(first: 100, isFork: false, ownerAffiliations: OWNER) {
           totalCount
           nodes {
@@ -170,7 +173,7 @@ def load_data() -> tuple[int, int, list[tuple[str, float, str]], int, list[dict]
     gql = fetch_graphql(USERNAME, TOKEN)
     if gql:
         repos_node = gql["repositories"]
-        repo_count = repos_node["totalCount"]
+        repo_count = gql["publicRepos"]["totalCount"]
         stars = sum(n["stargazerCount"] for n in repos_node["nodes"])
         lang_bytes: dict[str, tuple[int, str]] = {}
         for n in repos_node["nodes"]:
@@ -241,7 +244,7 @@ def build_stats(total: int, active: int, repo_count: int, stars: int) -> str:
     cards = [
         (fmt_int(total), "NO ÚLTIMO ANO", "contribuições", CYAN),
         (str(active), "DIAS ATIVOS", "nos últimos 12 meses", GREEN),
-        (str(repo_count), "REPOSITÓRIOS", "próprios no GitHub", AMBER),
+        (str(repo_count), "REPOSITÓRIOS", "somente públicos", AMBER),
         (str(stars), "ESTRELAS", "recebidas em projetos", MAGENTA),
     ]
     cw, gap = 208, 16
