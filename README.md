@@ -32,17 +32,17 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile/xp-dobem.svg?v=8" width="49%" alt="Dobem Tech — Desenvolvedor Back-end / DevOps" />
-  <img src="assets/profile/xp-cyberethic.svg?v=8" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
+  <img src="assets/profile/xp-dobem.svg?v=10" width="49%" alt="Dobem Tech — Desenvolvedor Back-end / DevOps" />
+  <img src="assets/profile/xp-cyberethic.svg?v=10" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
 </p>
 
 ## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
 
 <p align="center">
-  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=8" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
-  <a href="https://github.com/luci-jr/2lopes-sti"><img src="assets/profile/project-2lopes.svg?v=8" width="49%" alt="2Lopes STI — Plataforma SaaS Empresarial" /></a>
-  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=8" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
-  <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=8" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
+  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=10" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
+  <a href="https://github.com/luci-jr/2lopes-sti"><img src="assets/profile/project-2lopes.svg?v=10" width="49%" alt="2Lopes STI — Plataforma SaaS Empresarial" /></a>
+  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=10" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
+  <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=10" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
 </p>
 
 ## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
