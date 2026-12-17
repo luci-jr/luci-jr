@@ -75,9 +75,11 @@
 <p align="center">
   <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/monafmenezes/monafmenezes/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+  <img src="assets/profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
+</p>
+<p align="center">
+  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
 </p>
 
 ## <img src="assets/profile/title-contact.svg" width="880" alt="06 // Contato" />
