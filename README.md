@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/profile/header.svg?v=4" width="100%" alt="Lucivaldo Junior — Back-end Engineer (Java 21 · Go 1.22+) | AWS Cloud & DevOps" />
+<a href="https://github.com/luci-jr">
+  <img src="assets/profile-card.png" width="880" alt="Lucivaldo Junior — Desenvolvedor Back-end & Cloud" />
+</a>
 
 <br/><br/>
 
@@ -80,6 +82,9 @@
 </p>
 <p align="center">
   <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+</p>
+<p align="center">
+  <img src="assets/profile/github-snake.svg" width="880" alt="Contribution Snake Animation" />
 </p>
 
 ## <img src="assets/profile/title-contact.svg" width="880" alt="06 // Contato" />

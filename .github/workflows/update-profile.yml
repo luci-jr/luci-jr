@@ -26,11 +26,18 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
         run: python3 scripts/update_stats.py
 
+      - name: Generate GitHub Contribution Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/profile/github-snake.svg?palette=github-dark&color_snake=#f59e0b&color_dots=#171e2e,#0e3a5c,#0284c7,#38bdf8,#bae6fd
+
       - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/profile/stats.svg assets/profile/langs.svg assets/profile/heatmap.svg assets/profile/heatmap-3d.svg
+          git add assets/profile/stats.svg assets/profile/langs.svg assets/profile/heatmap.svg assets/profile/heatmap-3d.svg assets/profile/github-snake.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore(profile): update dynamic telemetry SVGs"
             git push
