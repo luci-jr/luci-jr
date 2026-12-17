@@ -20,18 +20,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate dynamic telemetry SVGs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_PAT: ${{ secrets.GH_PAT }}
-        run: python3 scripts/update_stats.py
-
       - name: Generate GitHub Contribution Snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             assets/profile/github-snake.svg?palette=github-dark&color_snake=#f59e0b&color_dots=#171e2e,#0e3a5c,#0284c7,#38bdf8,#bae6fd
+
+      - name: Generate dynamic telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python3 scripts/update_stats.py
 
       - name: Commit updated SVGs
         run: |

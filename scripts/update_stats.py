@@ -297,7 +297,7 @@ def build_langs(langs: list[tuple[str, float, str]], source: str) -> str:
 def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
     n_weeks = len(weeks)
     ox, oy, step, size = 72, 72, 14.5, 11.5
-    cells_svg, month_labels = [], []
+    month_labels = []
     last_month = None
 
     for wi, week in enumerate(weeks):
@@ -311,58 +311,50 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
                         f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{MONTHS_PT[m]}</text>'
                     )
                 last_month = m
-        for di, d in enumerate(week):
-            if d is None:
-                continue
-            y = oy + di * step
-            lvl = min(d["level"], 4)
-            col = LEVEL_COLORS[lvl]
-            delay = wi * 0.018
-            if lvl >= 3:
-                anim = (
-                    f'<animate attributeName="opacity" values="0;1;0.55;1" '
-                    f'keyTimes="0;0.15;0.6;1" dur="3.2s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
-                )
-            elif d["count"] > 0:
-                anim = f'<animate attributeName="opacity" from="0.15" to="1" dur="0.4s" begin="{delay:.2f}s" fill="freeze"/>'
-            else:
-                anim = ""
-            cells_svg.append(
-                f'<rect x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}" rx="2.5" fill="{col}">'
-                f'{anim}<title>{d["date"]}: {d["count"]} contribuições</title></rect>'
-            )
 
     dlabels = [
         f'<text x="58" y="{oy + di * step + 9.5:.1f}" font-family="{MONO}" font-size="11" fill="{MUTED}" text-anchor="end">{lbl}</text>'
         for di, lbl in [(1, "seg"), (3, "qua"), (5, "sex")]
     ]
     leg_x = 735
-    leg_svg = [f'<text x="{leg_x - 8}" y="198" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>']
+    leg_svg = [f'<text x="{leg_x - 8}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>']
     for i, col in enumerate(LEVEL_COLORS):
-        leg_svg.append(f'<rect x="{leg_x + i * 15}" y="188" width="11" height="11" rx="2.5" fill="{col}"/>')
-    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="198" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
+        leg_svg.append(f'<rect x="{leg_x + i * 15}" y="208" width="11" height="11" rx="2.5" fill="{col}"/>')
+    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
+    snake_path = os.path.join(OUT_DIR, "github-snake.svg")
+    if os.path.exists(snake_path):
+        with open(snake_path, encoding="utf-8") as sf:
+            snake_raw = sf.read()
+        # Extrai viewBox e conteúdo interno do SVG gerado pelo Platane/snk
+        m_vb = re.search(r'viewBox="([^"]+)"', snake_raw)
+        vb = m_vb.group(1) if m_vb else "-16 -32 880 192"
+        inner = re.sub(r'^<svg[^>]*>', '', snake_raw.strip())
+        inner = re.sub(r'</svg>\s*$', '', inner)
+        grid_content = f'<svg x="54" y="42" width="790" height="172" viewBox="{vb}">{inner}</svg>'
+    else:
+        cells_svg = []
+        for wi, week in enumerate(weeks):
+            x = ox + wi * step
+            for di, d in enumerate(week):
+                if d is None:
+                    continue
+                y = oy + di * step
+                col = LEVEL_COLORS[min(d["level"], 4)]
+                cells_svg.append(
+                    f'<rect x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}" rx="2.5" fill="{col}">'
+                    f'<title>{d["date"]}: {d["count"]} contribuições</title></rect>'
+                )
+        grid_content = "".join(cells_svg)
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 234" width="880" height="234" role="img">
 <title>Contribuições no último ano: {fmt_int(total)}</title>
-<defs>
-  <linearGradient id="scanBar" x1="0" x2="1">
-    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
-    <stop offset=".5" stop-color="{CYAN}" stop-opacity=".16"/>
-    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
-  </linearGradient>
-  <clipPath id="gridClip"><rect x="70" y="70" width="772" height="106" rx="4"/></clipPath>
-</defs>
-<rect x="1" y="1" width="878" height="212" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
+<rect x="1" y="1" width="878" height="232" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
 <text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
 {''.join(month_labels)}
 {''.join(dlabels)}
-{''.join(cells_svg)}
-<g clip-path="url(#gridClip)">
-  <rect x="-80" y="70" width="80" height="106" fill="url(#scanBar)">
-    <animate attributeName="x" values="-80;860;860" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
-  </rect>
-</g>
+{grid_content}
 {''.join(leg_svg)}
 </svg>"""
 
