@@ -315,10 +315,21 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
             if d is None:
                 continue
             y = oy + di * step
-            col = LEVEL_COLORS[min(d["level"], 4)]
+            lvl = min(d["level"], 4)
+            col = LEVEL_COLORS[lvl]
+            delay = wi * 0.018
+            if lvl >= 3:
+                anim = (
+                    f'<animate attributeName="opacity" values="0;1;0.55;1" '
+                    f'keyTimes="0;0.15;0.6;1" dur="3.2s" begin="{delay:.2f}s" repeatCount="indefinite"/>'
+                )
+            elif d["count"] > 0:
+                anim = f'<animate attributeName="opacity" from="0.15" to="1" dur="0.4s" begin="{delay:.2f}s" fill="freeze"/>'
+            else:
+                anim = ""
             cells_svg.append(
                 f'<rect x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}" rx="2.5" fill="{col}">'
-                f'<title>{d["date"]}: {d["count"]} contribuições</title></rect>'
+                f'{anim}<title>{d["date"]}: {d["count"]} contribuições</title></rect>'
             )
 
     dlabels = [
@@ -333,12 +344,25 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
 <title>Contribuições no último ano: {fmt_int(total)}</title>
+<defs>
+  <linearGradient id="scanBar" x1="0" x2="1">
+    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
+    <stop offset=".5" stop-color="{CYAN}" stop-opacity=".16"/>
+    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="gridClip"><rect x="70" y="70" width="772" height="106" rx="4"/></clipPath>
+</defs>
 <rect x="1" y="1" width="878" height="212" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
 <text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
 {''.join(month_labels)}
 {''.join(dlabels)}
 {''.join(cells_svg)}
+<g clip-path="url(#gridClip)">
+  <rect x="-80" y="70" width="80" height="106" fill="url(#scanBar)">
+    <animate attributeName="x" values="-80;860;860" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</g>
 {''.join(leg_svg)}
 </svg>"""
 
