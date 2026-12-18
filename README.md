@@ -40,7 +40,7 @@
   <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
   <a href="https://github.com/luci-jr/jambu-core-open"><img src="assets/profile/project-jambu-open.svg?v=1" width="49%" alt="Jambu Core Open — Servidor MCP Nativo e Squad IA em Go" /></a>
   <a href="https://github.com/luci-jr/jambu-duall-boot"><img src="assets/profile/project-jambu-duall-boot.svg?v=1" width="49%" alt="Jambu Dual Boot — Seletor UEFI rEFInd Sumi-e" /></a>
-  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/project-grupo6-medsaude.svg?v=1" width="49%" alt="Med+Saúde (Grupo 6) — Contact Center Omnichannel AWS" /></a>
+  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/project-grupo6-medsaude.svg?v=2" width="49%" alt="Med+Saúde (Grupo 6) — Contact Center Omnichannel AWS" /></a>
   <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
   <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Solução Serverless SaaS na AWS" /></a>
 </p>
