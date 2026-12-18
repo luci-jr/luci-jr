@@ -38,9 +38,9 @@
 
 <p align="center">
   <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
-  <a href="https://github.com/luci-jr/2lopes-sti"><img src="assets/profile/project-2lopes.svg?v=11" width="49%" alt="2Lopes STI — Plataforma SaaS Empresarial" /></a>
+  <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Solução Serverless SaaS na AWS" /></a>
   <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
-  <a href="https://github.com/luci-jr/Desenvolvimento-Back-End"><img src="assets/profile/project-backend.svg?v=11" width="49%" alt="Lab Back-End Go, Java e AWS" /></a>
+  <a href="https://github.com/luci-jr/api-rest_e_frontend_em_react"><img src="assets/profile/project-api-go.svg?v=1" width="49%" alt="API REST Go, PostgreSQL, Docker e React Retro Arcade" /></a>
 </p>
 
 ## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
