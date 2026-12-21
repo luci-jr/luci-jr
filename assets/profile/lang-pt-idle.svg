@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" width="118" height="36" role="img">
+<title>PT-BR</title>
+<rect x="2" y="4" width="114" height="31" rx="5" fill="#070a12" fill-opacity="1"/>
+<rect x="2" y="1" width="114" height="31" rx="5" fill="#0f1420" stroke="#232a3b" stroke-width="1.5"/>
+<circle cx="18" cy="17" r="3" fill="#334155"/>
+<text x="68" y="21" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="800" fill="#94a3b8" text-anchor="middle" letter-spacing="1">PT-BR</text>
+</svg>
