@@ -60,16 +60,16 @@
 ## <img src="assets/profile/en/title-stats.svg?v=1" width="880" alt="05 // Telemetry & Activity" />
 
 <p align="center">
-  <img src="assets/profile/stats.svg" width="880" alt="Public GitHub stats" />
+  <img src="assets/profile/en/stats.svg?v=1" width="880" alt="Public GitHub stats" />
 </p>
 <p align="center">
-  <img src="assets/profile/langs.svg" width="880" alt="Most used languages across public repositories" />
+  <img src="assets/profile/en/langs.svg?v=1" width="880" alt="Most used languages across public repositories" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg?v=13" width="880" alt="Contributions over the last year — Snake Animation" />
+  <img src="assets/profile/en/heatmap.svg?v=1" width="880" alt="Contributions over the last year — Snake Animation" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap-3d.svg" width="880" alt="3D Contributions graph" />
+  <img src="assets/profile/en/heatmap-3d.svg?v=1" width="880" alt="3D Contributions graph" />
 </p>
 <p align="center">
   <img src="assets/coding.gif" width="880" alt="Mario Coding" />
@@ -79,7 +79,7 @@
 
 <div align="center">
 
-<p><em>Open to Junior Back-end (Go / Java) and DevOps opportunities, interesting projects, and great engineering conversations.</em></p>
+<p><em>Open to Back-end (Go / Java) and DevOps opportunities, interesting projects, and great engineering conversations.</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg?v=3" width="136" alt="LinkedIn — /in/lucivaldojr" /></a>

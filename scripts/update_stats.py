@@ -41,21 +41,75 @@ LEVEL_3D = [
     ("#38bdf8", "#0ea5e9", "#0284c7"),
     ("#e0f2fe", "#7dd3fc", "#38bdf8"),
 ]
-MONTHS_PT = ["", "jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+MONTHS_I18N = {
+    "pt": ["", "jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
+    "en": ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+}
+
+I18N = {
+    "pt": {
+        "last_year": "NO ÚLTIMO ANO",
+        "contributions": "contribuições",
+        "active_days_lbl": "DIAS ATIVOS",
+        "last_12m": "nos últimos 12 meses",
+        "repos_lbl": "REPOSITÓRIOS",
+        "public_only": "somente públicos",
+        "stars_lbl": "ESTRELAS",
+        "stars_sub": "recebidas em projetos",
+        "langs_title": "LINGUAGENS MAIS USADAS",
+        "langs_sub": "atualização automática",
+        "contrib_title": "CONTRIBUIÇÕES NO ÚLTIMO ANO",
+        "contrib_3d": "CONTRIBUIÇÕES NO ÚLTIMO ANO · 3D",
+        "days": [(1, "seg"), (3, "qua"), (5, "sex")],
+        "less": "menos",
+        "more": "mais",
+        "active_days_sm": "dias ativos",
+        "streak_unit": "dias",
+        "longest_streak": "maior sequência",
+        "avg_day": "média por dia ativo",
+        "height_note": "altura = contribuições do dia",
+        "sep": ".",
+        "dec": ",",
+    },
+    "en": {
+        "last_year": "LAST YEAR",
+        "contributions": "contributions",
+        "active_days_lbl": "ACTIVE DAYS",
+        "last_12m": "in the last 12 months",
+        "repos_lbl": "REPOSITORIES",
+        "public_only": "public only",
+        "stars_lbl": "STARS",
+        "stars_sub": "received on projects",
+        "langs_title": "MOST USED LANGUAGES",
+        "langs_sub": "auto-updated",
+        "contrib_title": "CONTRIBUTIONS IN THE LAST YEAR",
+        "contrib_3d": "CONTRIBUTIONS IN THE LAST YEAR · 3D",
+        "days": [(1, "Mon"), (3, "Wed"), (5, "Fri")],
+        "less": "less",
+        "more": "more",
+        "active_days_sm": "active days",
+        "streak_unit": "days",
+        "longest_streak": "longest streak",
+        "avg_day": "avg per active day",
+        "height_note": "height = daily contributions",
+        "sep": ",",
+        "dec": ".",
+    },
+}
 
 
-def fmt_int(n: int) -> str:
-    return f"{n:,}".replace(",", ".")
+def fmt_int(n: int, sep: str = ".") -> str:
+    return f"{n:,}".replace(",", sep)
 
 
-def write_svg(name: str, content: str) -> None:
-    os.makedirs(OUT_DIR, exist_ok=True)
-    path = os.path.join(OUT_DIR, name)
+def write_svg(name: str, content: str, out_dir: str = OUT_DIR) -> None:
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, name)
     cleaned = content.strip() + "\n"
     ET.fromstring(cleaned)
     with open(path, "w", encoding="utf-8") as f:
         f.write(cleaned)
-    print(f"OK: {name}")
+    print(f"OK: {os.path.relpath(path, ROOT_DIR)}")
 
 
 def http_get(url: str, headers: dict[str, str] | None = None) -> str:
@@ -240,12 +294,13 @@ def group_weeks(days: list[dict]) -> list[list[dict | None]]:
     return weeks
 
 
-def build_stats(total: int, active: int, repo_count: int, stars: int) -> str:
+def build_stats(total: int, active: int, repo_count: int, stars: int, lang: str = "pt") -> str:
+    t = I18N[lang]
     cards = [
-        (fmt_int(total), "NO ÚLTIMO ANO", "contribuições", CYAN),
-        (str(active), "DIAS ATIVOS", "nos últimos 12 meses", GREEN),
-        (str(repo_count), "REPOSITÓRIOS", "somente públicos", AMBER),
-        (str(stars), "ESTRELAS", "recebidas em projetos", MAGENTA),
+        (fmt_int(total, t["sep"]), t["last_year"], t["contributions"], CYAN),
+        (str(active), t["active_days_lbl"], t["last_12m"], GREEN),
+        (str(repo_count), t["repos_lbl"], t["public_only"], AMBER),
+        (str(stars), t["stars_lbl"], t["stars_sub"], MAGENTA),
     ]
     cw, gap = 208, 16
     items = []
@@ -266,7 +321,8 @@ def build_stats(total: int, active: int, repo_count: int, stars: int) -> str:
 </svg>"""
 
 
-def build_langs(langs: list[tuple[str, float, str]], source: str) -> str:
+def build_langs(langs: list[tuple[str, float, str]], source: str, lang: str = "pt") -> str:
+    t = I18N[lang]
     bar_w = 832.0
     bx = 24.0
     segs = []
@@ -288,22 +344,24 @@ def build_langs(langs: list[tuple[str, float, str]], source: str) -> str:
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 124" width="880" height="124" role="img">
-<title>Linguagens mais usadas</title>
+<title>{t["langs_title"]}</title>
 <defs>
   <clipPath id="barClip"><rect x="24" y="44" width="832" height="10" rx="5"/></clipPath>
   <clipPath id="scClip"><rect width="880" height="124" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="878" height="122" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
-<text x="24" y="28" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">LINGUAGENS MAIS USADAS</text>
-<text x="856" y="28" font-family="{MONO}" font-size="11.5" fill="{MUTED}" text-anchor="end">atualização automática · {html.escape(source)}</text>
+<text x="24" y="28" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">{t["langs_title"]}</text>
+<text x="856" y="28" font-family="{MONO}" font-size="11.5" fill="{MUTED}" text-anchor="end">{t["langs_sub"]} · {html.escape(source)}</text>
 <g clip-path="url(#barClip)">{''.join(segs)}</g>
 {''.join(legend)}
 <g clip-path="url(#scClip)"><rect x="0" y="-50" width="880" height="50" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 190" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
 
-def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
+def build_heatmap_2d(weeks: list[list[dict | None]], total: int, lang: str = "pt") -> str:
+    t = I18N[lang]
+    months = MONTHS_I18N[lang]
     n_weeks = len(weeks)
     ox, oy, step, size = 72, 72, 14.5, 11.5
     month_labels = []
@@ -317,19 +375,19 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
             if m != last_month:
                 if wi < n_weeks - 1:
                     month_labels.append(
-                        f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{MONTHS_PT[m]}</text>'
+                        f'<text x="{x:.1f}" y="58" font-family="{MONO}" font-size="11" fill="{MUTED}">{months[m]}</text>'
                     )
                 last_month = m
 
     dlabels = [
         f'<text x="58" y="{oy + di * step + 9.5:.1f}" font-family="{MONO}" font-size="11" fill="{MUTED}" text-anchor="end">{lbl}</text>'
-        for di, lbl in [(1, "seg"), (3, "qua"), (5, "sex")]
+        for di, lbl in t["days"]
     ]
     leg_x = 735
-    leg_svg = [f'<text x="{leg_x - 8}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>']
+    leg_svg = [f'<text x="{leg_x - 8}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">{t["less"]}</text>']
     for i, col in enumerate(LEVEL_COLORS):
         leg_svg.append(f'<rect x="{leg_x + i * 15}" y="208" width="11" height="11" rx="2.5" fill="{col}"/>')
-    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">mais</text>')
+    leg_svg.append(f'<text x="{leg_x + 5 * 15 + 4}" y="218" font-family="{MONO}" font-size="10.5" fill="{MUTED}">{t["more"]}</text>')
 
     snake_path = os.path.join(OUT_DIR, "github-snake.svg")
     snake_style = ""
@@ -342,7 +400,6 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
         if m_st:
             snake_style = m_st.group(0)
             inner = inner.replace(snake_style, "", 1)
-        # Platane/snk viewBox é "-16 -32 880 192"; translate(68, 72) scale(0.898) alinha perfeitamente ao card
         grid_content = f'<g transform="translate(68, 72) scale(0.898)">{inner}</g>'
     else:
         cells_svg = []
@@ -355,20 +412,20 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
                 col = LEVEL_COLORS[min(d["level"], 4)]
                 cells_svg.append(
                     f'<rect x="{x:.1f}" y="{y:.1f}" width="{size}" height="{size}" rx="2.5" fill="{col}">'
-                    f'<title>{d["date"]}: {d["count"]} contribuições</title></rect>'
+                    f'<title>{d["date"]}: {d["count"]} {t["contributions"]}</title></rect>'
                 )
         grid_content = "".join(cells_svg)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 234" width="880" height="234" role="img">
-<title>Contribuições no último ano: {fmt_int(total)}</title>
+<title>{t["contrib_title"]}: {fmt_int(total, t["sep"])}</title>
 {snake_style}
 <defs>
   <clipPath id="scClip"><rect width="880" height="234" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="878" height="232" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
-<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
-<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
+<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">{t["contrib_title"]}</text>
+<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total, t["sep"])}</tspan><tspan fill="{MUTED}"> {t["contributions"]}</tspan></text>
 {''.join(month_labels)}
 {''.join(dlabels)}
 {grid_content}
@@ -376,32 +433,10 @@ def build_heatmap_2d(weeks: list[list[dict | None]], total: int) -> str:
 <g clip-path="url(#scClip)"><rect x="0" y="-60" width="880" height="60" fill="url(#scGrad)"><animateTransform attributeName="transform" type="translate" values="0 0;0 310" dur="7s" repeatCount="indefinite"/></rect></g>
 </svg>"""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 214" width="880" height="214" role="img">
-<title>Contribuições no último ano: {fmt_int(total)}</title>
-<defs>
-  <linearGradient id="scanBar" x1="0" x2="1">
-    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
-    <stop offset=".5" stop-color="{CYAN}" stop-opacity=".16"/>
-    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
-  </linearGradient>
-  <clipPath id="gridClip"><rect x="70" y="70" width="772" height="106" rx="4"/></clipPath>
-</defs>
-<rect x="1" y="1" width="878" height="212" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
-<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO</text>
-<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
-{''.join(month_labels)}
-{''.join(dlabels)}
-{''.join(cells_svg)}
-<g clip-path="url(#gridClip)">
-  <rect x="-80" y="70" width="80" height="106" fill="url(#scanBar)">
-    <animate attributeName="x" values="-80;860;860" keyTimes="0;.55;1" dur="5.5s" repeatCount="indefinite"/>
-  </rect>
-</g>
-{''.join(leg_svg)}
-</svg>"""
 
-
-def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, streak: int, avg: float) -> str:
+def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, streak: int, avg: float, lang: str = "pt") -> str:
+    t = I18N[lang]
+    months = MONTHS_I18N[lang]
     ox, oy = 175.0, 165.0
     wx, wy = 11.4, 3.1
     dx, dy = -12.0, 5.2
@@ -422,7 +457,7 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
                 if wi < len(weeks) - 1:
                     mx, my = iso(wi, 7.6, 0.0)
                     month_labels.append(
-                        f'<text x="{mx:.1f}" y="{my:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="middle">{MONTHS_PT[m]}</text>'
+                        f'<text x="{mx:.1f}" y="{my:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="middle">{months[m]}</text>'
                     )
                 last_month = m
 
@@ -444,7 +479,7 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
                 left_pts = f"{t3[0]:.1f},{t3[1]:.1f} {t2[0]:.1f},{t2[1]:.1f} {b2[0]:.1f},{b2[1]:.1f} {b3[0]:.1f},{b3[1]:.1f}"
                 right_pts = f"{t2[0]:.1f},{t2[1]:.1f} {t1[0]:.1f},{t1[1]:.1f} {b1[0]:.1f},{b1[1]:.1f} {b2[0]:.1f},{b2[1]:.1f}"
                 prisms.append(
-                    f'<g><title>{d["date"]}: {cnt} contribuições</title>'
+                    f'<g><title>{d["date"]}: {cnt} {t["contributions"]}</title>'
                     f'<polygon points="{left_pts}" fill="{left_c}"/>'
                     f'<polygon points="{right_pts}" fill="{right_c}"/>'
                     f'<polygon points="{top_pts}" fill="{top_c}"/></g>'
@@ -453,44 +488,44 @@ def build_heatmap_3d(weeks: list[list[dict | None]], total: int, active: int, st
                 prisms.append(f'<polygon points="{top_pts}" fill="{top_c}"/>')
 
     dlabels = []
-    for di, lbl in [(1, "seg"), (3, "qua"), (5, "sex")]:
+    for di, lbl in t["days"]:
         lx, ly = iso(-1.4, di + 0.5, 0.0)
         dlabels.append(
             f'<text x="{lx:.1f}" y="{ly:.1f}" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">{lbl}</text>'
         )
 
-    avg_str = f"{avg:.1f}".replace(".", ",")
+    avg_str = f"{avg:.1f}".replace(".", t["dec"])
     leg_x = 760
     leg_3d = [
-        f'<text x="{leg_x - 8}" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">menos</text>',
-        f'<text x="856" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">mais</text>',
-        f'<text x="856" y="96" font-family="{MONO}" font-size="10" fill="{MUTED}" text-anchor="end">altura = contribuições do dia</text>',
+        f'<text x="{leg_x - 8}" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">{t["less"]}</text>',
+        f'<text x="856" y="78" font-family="{MONO}" font-size="10.5" fill="{MUTED}" text-anchor="end">{t["more"]}</text>',
+        f'<text x="856" y="96" font-family="{MONO}" font-size="10" fill="{MUTED}" text-anchor="end">{t["height_note"]}</text>',
     ]
     for i, col in enumerate(LEVEL_COLORS):
         bh = 5 + i * 3
         leg_3d.append(f'<rect x="{leg_x + i * 13}" y="{80 - bh}" width="9" height="{bh}" rx="1.5" fill="{col}"/>')
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 390" width="880" height="390" role="img">
-<title>Contribuições no último ano em 3D: {fmt_int(total)}</title>
+<title>{t["contrib_3d"]}: {fmt_int(total, t["sep"])}</title>
 <defs>
   <clipPath id="scClip"><rect width="880" height="390" rx="8"/></clipPath>
   <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity="0"/><stop offset="1" stop-color="{CYAN}" stop-opacity=".08"/></linearGradient>
 </defs>
 <rect x="1" y="1" width="878" height="388" rx="8" fill="{CARD}" stroke="{BORDER}" stroke-width="1.5"/>
-<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">CONTRIBUIÇÕES NO ÚLTIMO ANO · 3D</text>
-<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total)}</tspan><tspan fill="{MUTED}"> contribuições</tspan></text>
+<text x="24" y="30" font-family="{MONO}" font-size="12" font-weight="700" fill="{CYAN}" letter-spacing="1.8">{t["contrib_3d"]}</text>
+<text x="856" y="30" font-family="{MONO}" font-size="12" fill="{TEXT}" text-anchor="end"><tspan font-weight="700">{fmt_int(total, t["sep"])}</tspan><tspan fill="{MUTED}"> {t["contributions"]}</tspan></text>
 
 <rect x="24" y="50" width="22" height="3" rx="1.5" fill="{CYAN}"/>
 <text x="24" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{active}</text>
-<text x="24" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">dias ativos</text>
+<text x="24" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">{t["active_days_sm"]}</text>
 
 <rect x="150" y="50" width="22" height="3" rx="1.5" fill="{GREEN}"/>
-<text x="150" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{streak} dias</text>
-<text x="150" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">maior sequência</text>
+<text x="150" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{streak} {t["streak_unit"]}</text>
+<text x="150" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">{t["longest_streak"]}</text>
 
 <rect x="292" y="50" width="22" height="3" rx="1.5" fill="{AMBER}"/>
 <text x="292" y="78" font-family="{SANS}" font-size="22" font-weight="800" fill="{TEXT}">{avg_str}</text>
-<text x="292" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">média por dia ativo</text>
+<text x="292" y="96" font-family="{SANS}" font-size="11.5" fill="{MUTED}">{t["avg_day"]}</text>
 
 {''.join(leg_3d)}
 {''.join(dlabels)}
@@ -505,10 +540,11 @@ def main() -> None:
     active, streak, avg = compute_metrics(days)
     weeks = group_weeks(days)
 
-    write_svg("stats.svg", build_stats(total_contrib, active, repo_count, stars))
-    write_svg("langs.svg", build_langs(langs, source))
-    write_svg("heatmap.svg", build_heatmap_2d(weeks, total_contrib))
-    write_svg("heatmap-3d.svg", build_heatmap_3d(weeks, total_contrib, active, streak, avg))
+    for lang, out_dir in [("pt", OUT_DIR), ("en", os.path.join(OUT_DIR, "en"))]:
+        write_svg("stats.svg", build_stats(total_contrib, active, repo_count, stars, lang), out_dir)
+        write_svg("langs.svg", build_langs(langs, source, lang), out_dir)
+        write_svg("heatmap.svg", build_heatmap_2d(weeks, total_contrib, lang), out_dir)
+        write_svg("heatmap-3d.svg", build_heatmap_3d(weeks, total_contrib, active, streak, avg, lang), out_dir)
     print(f"Done ({source}): total={total_contrib}, active={active}, streak={streak}, avg={avg:.1f}")
 
 
