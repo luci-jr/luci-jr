@@ -1,25 +1,21 @@
-<div align="center">
-
-<p>
+<p align="right">
   <a href="README.md"><img src="https://img.shields.io/badge/LANG-ENGLISH-24292F?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English" /></a>
   &nbsp;
   <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/LANG-PORTUGU%C3%8AS%20(BR)-0969DA?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Português (BR)" /></a>
 </p>
 
-<table align="center">
+<table width="100%">
   <tr>
-    <td valign="middle">
-      <img src="assets/profile/header-left.svg?v=3" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
+    <td width="60%" valign="middle">
+      <img src="assets/profile/header-left.svg?v=3" width="100%" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
     </td>
-    <td valign="middle" align="center">
-      <img src="assets/profile/console-top.svg?v=2" width="340" alt="ÉGUA MANO! GAMER · WASM" /><br/>
-      <a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/egua_mano.gif" width="340" alt="Égua Mano! Gamer — Clique para jogar" /></a><br/>
-      <img src="assets/profile/console-bottom.svg" width="340" alt="Controles do console" />
+    <td width="40%" valign="middle" align="center">
+      <img src="assets/profile/console-top.svg?v=2" width="100%" alt="ÉGUA MANO! GAMER · WASM" /><br/>
+      <a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/egua_mano.gif" width="100%" alt="Égua Mano! Gamer — Clique para jogar" /></a><br/>
+      <img src="assets/profile/console-bottom.svg" width="100%" alt="Controles do console" />
     </td>
   </tr>
 </table>
-
-</div>
 
 <p align="center">
   <img src="assets/profile/title-about.svg?v=9" width="100%" alt="01 // Sobre" />
