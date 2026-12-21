@@ -21,13 +21,17 @@
 
 </div>
 
-## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
+<p align="center">
+  <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
+</p>
 
 <p align="center">
   <img src="assets/profile/about-card.svg?v=12" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end e DevOps" />
 </p>
 
-## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
+<p align="center">
+  <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
+</p>
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
@@ -40,7 +44,9 @@
   <img src="assets/profile/xp-cyberethic.svg?v=11" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
 </p>
 
-## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
+<p align="center">
+  <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
+</p>
 
 <p align="center">
   <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
@@ -51,13 +57,17 @@
   <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Solução Serverless SaaS na AWS" /></a>
 </p>
 
-## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
+<p align="center">
+  <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
+</p>
 
 <p align="center">
   <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
-## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
+<p align="center">
+  <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
+</p>
 
 <p align="center">
   <img src="assets/profile/stats.svg" width="880" alt="Métricas públicas do GitHub" />
@@ -75,7 +85,9 @@
   <img src="assets/coding.gif" width="880" alt="Mario Coding" />
 </p>
 
-## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
+<p align="center">
+  <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
+</p>
 
 <div align="center">
 
