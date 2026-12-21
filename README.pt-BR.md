@@ -22,20 +22,20 @@
 </div>
 
 <p align="center">
-  <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
+  <img src="assets/profile/title-about.svg?v=9" width="100%" alt="01 // Sobre" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/about-card.svg?v=12" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end e DevOps" />
+  <img src="assets/profile/about-card.svg?v=12" width="100%" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end e DevOps" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
+  <img src="assets/profile/title-xp.svg?v=9" width="100%" alt="02 // Credenciais & Experiência" />
 </p>
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
-    <img src="assets/profile/cert-banner.svg?v=11" width="880" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
+    <img src="assets/profile/cert-banner.svg?v=11" width="100%" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
   </a>
 </p>
 
@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
+  <img src="assets/profile/title-projects.svg?v=9" width="100%" alt="03 // Projetos em Destaque" />
 </p>
 
 <p align="center">
@@ -58,35 +58,35 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
+  <img src="assets/profile/title-stack.svg?v=9" width="100%" alt="04 // Arsenal Tech" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
+  <img src="assets/profile/stack-card.svg?v=11" width="100%" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
+  <img src="assets/profile/title-stats.svg?v=9" width="100%" alt="05 // Telemetria & Atividade" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/stats.svg" width="880" alt="Métricas públicas do GitHub" />
+  <img src="assets/profile/stats.svg" width="100%" alt="Métricas públicas do GitHub" />
 </p>
 <p align="center">
-  <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
+  <img src="assets/profile/langs.svg" width="100%" alt="Linguagens mais usadas nos repositórios públicos" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg?v=13" width="880" alt="Contribuições no último ano — Snake Animation" />
+  <img src="assets/profile/heatmap.svg?v=13" width="100%" alt="Contribuições no último ano — Snake Animation" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+  <img src="assets/profile/heatmap-3d.svg" width="100%" alt="Contribuições no último ano em 3D" />
 </p>
 <p align="center">
-  <img src="assets/coding.gif" width="880" alt="Mario Coding" />
+  <img src="assets/coding.gif" width="100%" alt="Mario Coding" />
 </p>
 
 <p align="center">
-  <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
+  <img src="assets/profile/title-contact.svg?v=9" width="100%" alt="06 // Contato" />
 </p>
 
 <div align="center">
