@@ -1,5 +1,11 @@
 <div align="center">
 
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/LANG-ENGLISH-0969DA?style=for-the-badge&logo=googletranslate&logoColor=white" alt="English" /></a>
+  &nbsp;
+  <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/LANG-PORTUGU%C3%8AS%20(BR)-24292F?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Português (BR)" /></a>
+</p>
+
 <table align="center">
   <tr>
     <td valign="middle">
@@ -7,21 +13,21 @@
     </td>
     <td valign="middle" align="center">
       <img src="assets/profile/console-top.svg?v=2" width="340" alt="ÉGUA MANO! GAMER · WASM" /><br/>
-      <a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/egua_mano.gif" width="340" alt="Égua Mano! Gamer — Clique para jogar" /></a><br/>
-      <img src="assets/profile/console-bottom.svg" width="340" alt="Controles do console" />
+      <a href="https://luci-jr.github.io/egua-mano_gamer/"><img src="assets/egua_mano.gif" width="340" alt="Égua Mano! Gamer — Click to play" /></a><br/>
+      <img src="assets/profile/console-bottom.svg" width="340" alt="Console controls" />
     </td>
   </tr>
 </table>
 
 </div>
 
-## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // Sobre" />
+## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // About" />
 
 <p align="center">
-  <img src="assets/profile/about-card.svg?v=12" width="880" alt="Sobre Lucivaldo Junior — Desenvolvedor Back-end e DevOps" />
+  <img src="assets/profile/about-card.svg?v=12" width="880" alt="About Lucivaldo Junior — Back-end & DevOps Engineer" />
 </p>
 
-## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credenciais & Experiência" />
+## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credentials & Experience" />
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
@@ -30,60 +36,60 @@
 </p>
 
 <p align="center">
-  <img src="assets/profile/xp-dobem.svg?v=11" width="49%" alt="Dobem Tech — Desenvolvedor Back-end / DevOps" />
-  <img src="assets/profile/xp-cyberethic.svg?v=11" width="49%" alt="Cyberethic Solution — Desenvolvedor Júnior / DevOps" />
+  <img src="assets/profile/xp-dobem.svg?v=11" width="49%" alt="Dobem Tech — Back-end / DevOps Developer" />
+  <img src="assets/profile/xp-cyberethic.svg?v=11" width="49%" alt="Cyberethic Solution — Junior Developer / DevOps" />
 </p>
 
-## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Projetos em Destaque" />
+## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Featured Projects" />
 
 <p align="center">
-  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — Jogo 2D em Go e WebAssembly" /></a>
-  <a href="https://github.com/luci-jr/jambu-core-open"><img src="assets/profile/project-jambu-open.svg?v=1" width="49%" alt="Jambu Core Open — Servidor MCP Nativo e Squad IA em Go" /></a>
-  <a href="https://github.com/luci-jr/jambu-duall-boot"><img src="assets/profile/project-jambu-duall-boot.svg?v=1" width="49%" alt="Jambu Dual Boot — Seletor UEFI rEFInd Sumi-e" /></a>
-  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/project-grupo6-medsaude.svg?v=2" width="49%" alt="Med+Saúde (Grupo 6) — Contact Center Omnichannel AWS" /></a>
-  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Plataforma de Curadoria Educacional" /></a>
-  <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Solução Serverless SaaS na AWS" /></a>
+  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — 2D Game in Go and WebAssembly" /></a>
+  <a href="https://github.com/luci-jr/jambu-core-open"><img src="assets/profile/project-jambu-open.svg?v=1" width="49%" alt="Jambu Core Open — Native MCP Server & AI Squad in Go" /></a>
+  <a href="https://github.com/luci-jr/jambu-dual-boot"><img src="assets/profile/project-jambu-duall-boot.svg?v=1" width="49%" alt="Jambu Dual Boot — Sumi-e rEFInd UEFI Selector" /></a>
+  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/project-grupo6-medsaude.svg?v=2" width="49%" alt="Med+Saúde (Group 6) — AWS Omnichannel Contact Center" /></a>
+  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Educational Curation Platform" /></a>
+  <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Serverless SaaS Solution on AWS" /></a>
 </p>
 
-## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Arsenal Tech" />
+## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Tech Arsenal" />
 
 <p align="center">
-  <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Arsenal Técnico — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
+  <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Tech Stack — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
-## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetria & Atividade" />
+## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetry & Activity" />
 
 <p align="center">
-  <img src="assets/profile/stats.svg" width="880" alt="Métricas públicas do GitHub" />
+  <img src="assets/profile/stats.svg" width="880" alt="Public GitHub stats" />
 </p>
 <p align="center">
-  <img src="assets/profile/langs.svg" width="880" alt="Linguagens mais usadas nos repositórios públicos" />
+  <img src="assets/profile/langs.svg" width="880" alt="Most used languages across public repositories" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap.svg?v=13" width="880" alt="Contribuições no último ano — Snake Animation" />
+  <img src="assets/profile/heatmap.svg?v=13" width="880" alt="Contributions over the last year — Snake Animation" />
 </p>
 <p align="center">
-  <img src="assets/profile/heatmap-3d.svg" width="880" alt="Contribuições no último ano em 3D" />
+  <img src="assets/profile/heatmap-3d.svg" width="880" alt="3D Contributions graph" />
 </p>
 <p align="center">
   <img src="assets/coding.gif" width="880" alt="Mario Coding" />
 </p>
 
-## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contato" />
+## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contact" />
 
 <div align="center">
 
-<p><em>Aberto a oportunidades Back-end (Go / Java) e DevOps Júnior, projetos e boas conversas sobre engenharia.</em></p>
+<p><em>Open to Junior Back-end (Go / Java) and DevOps opportunities, interesting projects, and great engineering conversations.</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg?v=3" width="136" alt="LinkedIn — /in/lucivaldojr" /></a>
-  <a href="https://github.com/luci-jr/luci-jr/raw/main/curriculo-lucivaldo-junior.pdf"><img src="assets/profile/contact-cv.svg" width="136" alt="Baixar Currículo em PDF" /></a>
-  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg?v=3" width="136" alt="Portfólio Web — lucivaldo.cloud" /></a>
+  <a href="https://github.com/luci-jr/luci-jr/raw/main/curriculo-lucivaldo-junior.pdf"><img src="assets/profile/contact-cv.svg" width="136" alt="Download Resume (PDF)" /></a>
+  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg?v=3" width="136" alt="Web Portfolio — lucivaldo.cloud" /></a>
   <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg?v=3" width="136" alt="WhatsApp — (91) 98268-7350" /></a>
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="136" alt="Discord — pequeno1987" /></a>
   <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="136" alt="E-mail — lucivaldojr25@gmail.com" /></a>
 </p>
 
-<img src="assets/profile/footer.svg" width="100%" alt="Insert Coin to Connect — Obrigado pela visita!" />
+<img src="assets/profile/footer.svg" width="100%" alt="Insert Coin to Connect — Thanks for visiting!" />
 
 </div>
