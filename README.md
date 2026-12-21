@@ -9,7 +9,7 @@
 <table align="center">
   <tr>
     <td valign="middle">
-      <img src="assets/profile/header-left.svg?v=3" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
+      <img src="assets/profile/en/header-left.svg?v=1" width="530" alt="Lucivaldo Junior — Back-end Engineer & Cloud" />
     </td>
     <td valign="middle" align="center">
       <img src="assets/profile/console-top.svg?v=2" width="340" alt="ÉGUA MANO! GAMER · WASM" /><br/>
@@ -21,43 +21,43 @@
 
 </div>
 
-## <img src="assets/profile/title-about.svg?v=9" width="880" alt="01 // About" />
+## <img src="assets/profile/en/title-about.svg?v=1" width="880" alt="01 // About" />
 
 <p align="center">
-  <img src="assets/profile/about-card.svg?v=12" width="880" alt="About Lucivaldo Junior — Back-end & DevOps Engineer" />
+  <img src="assets/profile/en/about-card.svg?v=1" width="880" alt="About Lucivaldo Junior — Back-end & DevOps Engineer" />
 </p>
 
-## <img src="assets/profile/title-xp.svg?v=9" width="880" alt="02 // Credentials & Experience" />
+## <img src="assets/profile/en/title-xp.svg?v=1" width="880" alt="02 // Credentials & Experience" />
 
 <p align="center">
   <a href="https://www.credly.com/badges/18c251c3-0f10-4206-a71c-a00638b75978/public_url">
-    <img src="assets/profile/cert-banner.svg?v=11" width="880" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
+    <img src="assets/profile/en/cert-banner.svg?v=1" width="880" alt="AWS Certified Cloud Practitioner & AWS re/Start Graduate" />
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/profile/xp-dobem.svg?v=11" width="49%" alt="Dobem Tech — Back-end / DevOps Developer" />
-  <img src="assets/profile/xp-cyberethic.svg?v=11" width="49%" alt="Cyberethic Solution — Junior Developer / DevOps" />
+  <img src="assets/profile/en/xp-dobem.svg?v=1" width="49%" alt="Dobem Tech — Back-end / DevOps Developer" />
+  <img src="assets/profile/en/xp-cyberethic.svg?v=1" width="49%" alt="Cyberethic Solution — Junior Developer / DevOps" />
 </p>
 
-## <img src="assets/profile/title-projects.svg?v=9" width="880" alt="03 // Featured Projects" />
+## <img src="assets/profile/en/title-projects.svg?v=1" width="880" alt="03 // Featured Projects" />
 
 <p align="center">
-  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/project-egua-mano.svg?v=11" width="49%" alt="Égua Mano! Gamer — 2D Game in Go and WebAssembly" /></a>
-  <a href="https://github.com/luci-jr/jambu-core-open"><img src="assets/profile/project-jambu-open.svg?v=1" width="49%" alt="Jambu Core Open — Native MCP Server & AI Squad in Go" /></a>
-  <a href="https://github.com/luci-jr/jambu-dual-boot"><img src="assets/profile/project-jambu-duall-boot.svg?v=1" width="49%" alt="Jambu Dual Boot — Sumi-e rEFInd UEFI Selector" /></a>
-  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/project-grupo6-medsaude.svg?v=2" width="49%" alt="Med+Saúde (Group 6) — AWS Omnichannel Contact Center" /></a>
-  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/project-comunidade.svg?v=11" width="49%" alt="Comunidade Tech — Educational Curation Platform" /></a>
-  <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Serverless SaaS Solution on AWS" /></a>
+  <a href="https://github.com/luci-jr/egua-mano_gamer"><img src="assets/profile/en/project-egua-mano.svg?v=1" width="49%" alt="Égua Mano! Gamer — 2D Game in Go and WebAssembly" /></a>
+  <a href="https://github.com/luci-jr/jambu-core-open"><img src="assets/profile/en/project-jambu-open.svg?v=1" width="49%" alt="Jambu Core Open — Native MCP Server & AI Squad in Go" /></a>
+  <a href="https://github.com/luci-jr/jambu-dual-boot"><img src="assets/profile/en/project-jambu-duall-boot.svg?v=1" width="49%" alt="Jambu Dual Boot — Sumi-e rEFInd UEFI Selector" /></a>
+  <a href="https://github.com/luci-jr/amazon-connect-medsaude"><img src="assets/profile/en/project-grupo6-medsaude.svg?v=1" width="49%" alt="Med+Saúde (Group 6) — AWS Omnichannel Contact Center" /></a>
+  <a href="https://github.com/luci-jr/comunidade-tech"><img src="assets/profile/en/project-comunidade.svg?v=1" width="49%" alt="Comunidade Tech — Educational Curation Platform" /></a>
+  <a href="https://github.com/luci-jr/jarvas-aws-architecture"><img src="assets/profile/en/project-jarvas-aws.svg?v=1" width="49%" alt="Jarvas AWS Architecture — Serverless SaaS Solution on AWS" /></a>
 </p>
 
-## <img src="assets/profile/title-stack.svg?v=9" width="880" alt="04 // Tech Arsenal" />
+## <img src="assets/profile/en/title-stack.svg?v=1" width="880" alt="04 // Tech Arsenal" />
 
 <p align="center">
-  <img src="assets/profile/stack-card.svg?v=11" width="880" alt="Tech Stack — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
+  <img src="assets/profile/en/stack-card.svg?v=1" width="880" alt="Tech Stack — Go, Java 21, Spring Boot 3, AWS, Docker Swarm, PostgreSQL, Redis, Angular" />
 </p>
 
-## <img src="assets/profile/title-stats.svg?v=9" width="880" alt="05 // Telemetry & Activity" />
+## <img src="assets/profile/en/title-stats.svg?v=1" width="880" alt="05 // Telemetry & Activity" />
 
 <p align="center">
   <img src="assets/profile/stats.svg" width="880" alt="Public GitHub stats" />
@@ -75,7 +75,7 @@
   <img src="assets/coding.gif" width="880" alt="Mario Coding" />
 </p>
 
-## <img src="assets/profile/title-contact.svg?v=9" width="880" alt="06 // Contact" />
+## <img src="assets/profile/en/title-contact.svg?v=1" width="880" alt="06 // Contact" />
 
 <div align="center">
 
@@ -83,13 +83,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg?v=3" width="136" alt="LinkedIn — /in/lucivaldojr" /></a>
-  <a href="https://github.com/luci-jr/luci-jr/raw/main/curriculo-lucivaldo-junior.pdf"><img src="assets/profile/contact-cv.svg" width="136" alt="Download Resume (PDF)" /></a>
-  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg?v=3" width="136" alt="Web Portfolio — lucivaldo.cloud" /></a>
+  <a href="https://github.com/luci-jr/luci-jr/raw/main/curriculo-lucivaldo-junior.pdf"><img src="assets/profile/en/contact-cv.svg?v=1" width="136" alt="Download Resume (PDF)" /></a>
+  <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/en/contact-portfolio.svg?v=1" width="136" alt="Web Portfolio — lucivaldo.cloud" /></a>
   <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg?v=3" width="136" alt="WhatsApp — (91) 98268-7350" /></a>
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="136" alt="Discord — pequeno1987" /></a>
   <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="136" alt="E-mail — lucivaldojr25@gmail.com" /></a>
 </p>
 
-<img src="assets/profile/footer.svg" width="100%" alt="Insert Coin to Connect — Thanks for visiting!" />
+<img src="assets/profile/en/footer.svg?v=1" width="100%" alt="Insert Coin to Connect — Thanks for visiting!" />
 
 </div>
