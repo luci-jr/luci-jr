@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 44" width="146" height="44" role="img">
+<title>Google Skills</title>
+<rect x="1" y="1" width="144" height="42" rx="8" fill="#111622" stroke="#232a3b" stroke-width="1.5"/>
+<rect x="1" y="10" width="3" height="24" rx="1.5" fill="#4285f4"/>
+<path d="M18.2 26.5h9.1a3.2 3.2 0 0 0 .3-6.4 4.5 4.5 0 0 0-8.6-1.1 3.7 3.7 0 0 0-.8 7.5z" fill="#4285f4" fill-opacity=".16" stroke="#4285f4" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="42" y="26.5" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5" font-weight="700" fill="#f1f5f9">G. Skills</text>
+</svg>
