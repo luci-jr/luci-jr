@@ -94,7 +94,7 @@
   <a href="https://www.credly.com/users/lucivaldojr/badges"><img src="assets/profile/contact-credly.svg?v=1" width="136" alt="Credly — Badges & Certifications" /></a>
   <a href="https://www.skills.google/public_profiles/d805ecc9-b3d0-45fa-99f6-555833bd2caf"><img src="assets/profile/contact-google-skills.svg?v=1" width="136" alt="Google Skills — Public Profile" /></a>
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="136" alt="Discord — pequeno1987" /></a>
-  <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="136" alt="E-mail — lucivaldojr25@gmail.com" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&to=lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="136" alt="E-mail — lucivaldojr25@gmail.com" /></a>
 </p>
 
 <img src="assets/profile/en/footer.svg?v=1" width="100%" alt="Insert Coin to Connect — Thanks for visiting!" />
