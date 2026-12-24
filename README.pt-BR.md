@@ -90,7 +90,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucivaldojr/"><img src="assets/profile/contact-linkedin.svg?v=3" width="136" alt="LinkedIn — /in/lucivaldojr" /></a>
-  <a href="https://github.com/luci-jr/luci-jr/raw/main/curriculo-lucivaldo-junior.pdf"><img src="assets/profile/contact-cv.svg" width="136" alt="Baixar Currículo em PDF" /></a>
+  <a href="https://www.credly.com/users/lucivaldojr/badges"><img src="assets/profile/contact-credly.svg?v=1" width="136" alt="Credly — Badges & Certificações" /></a>
   <a href="https://portifolio.lucivaldo.cloud"><img src="assets/profile/contact-portfolio.svg?v=3" width="136" alt="Portfólio Web — lucivaldo.cloud" /></a>
   <a href="https://www.skills.google/public_profiles/d805ecc9-b3d0-45fa-99f6-555833bd2caf"><img src="assets/profile/contact-google-skills.svg?v=1" width="136" alt="Google Skills — Perfil Público" /></a>
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="136" alt="Discord — pequeno1987" /></a>
