@@ -95,6 +95,7 @@
   <a href="https://wa.me/5591982687350"><img src="assets/profile/contact-whatsapp.svg?v=3" width="136" alt="WhatsApp — (91) 98268-7350" /></a>
   <a href="https://discord.com/users/pequeno1987"><img src="assets/profile/contact-discord.svg?v=3" width="136" alt="Discord — pequeno1987" /></a>
   <a href="mailto:lucivaldojr25@gmail.com"><img src="assets/profile/contact-email.svg?v=3" width="136" alt="E-mail — lucivaldojr25@gmail.com" /></a>
+  <a href="https://www.skills.google/public_profiles/d805ecc9-b3d0-45fa-99f6-555833bd2caf"><img src="https://img.shields.io/badge/Google%20Skills-Public%20Profile-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Skills Public Profile" /></a>
 </p>
 
 <img src="assets/profile/en/footer.svg?v=1" width="100%" alt="Insert Coin to Connect — Thanks for visiting!" />
